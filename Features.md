@@ -1,6 +1,6 @@
 ** Page Under Construction **
 
-## Features
+# Features
   * [Supported file types](#supported-file-types)
   * [Playback](#playback)
   * [Effects](#effects)
@@ -10,3 +10,91 @@
   * [View](#view)
   * [Usability](#usability)
   * [Customization](#customization)
+
+## Supported file types
+
+### Audio formats
+  * Supported natively - MP3, AAC, ALAC, FLAC<sup>*</sup>, AIFF/AIFC, AC3, WAV, CAF, and other Core Audio formats. See [entire list](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html).
+  * Supported via transcoding<sup>**</sup> - Vorbis, Opus, Windows Media Audio (WMA), Monkey's Audio (APE), MP2, WavPack (WV), Musepack (MPC), DSD Streaming File (DSF), and Digital Theater Systems (DTS)
+
+<sup>*</sup> FLAC is natively supported on macOS High Sierra and later versions, and is supported via transcoding on macOS Sierra and older versions.
+   
+<sup>**</sup> Aural Player will detect and automatically transcode (i.e. convert) the file, prior to playback, leaving the original file unmodified. Metadata, including cover art, will be read and displayed, if available. This whole process is seamless and effortless to the user.
+
+### Container formats
+M4A, OGG, Matroska Audio (MKA)
+
+### Playlist files
+M3U / M3U8
+
+NOTE - Only references to the local filesystem will be read. References to online streams will be ignored.
+
+### Playback
+
+  * Bookmarking - mark a single position or a segment loop between two track positions
+  * Track segment looping - define two loop points and loop between them indefinitely
+  * Specify 2 different custom seek lengths (fine-grained and coarse-grained seeking)
+  * Insert timed gaps of silence (up to 24 hours) before/after tracks ... either per track or for all tracks
+  * Delayed track playback, with up to a 24 hour delay
+  * Option to remember last playback position ... either per track or for all tracks
+  * "Jump to time" function - quickly skip to a specific track position
+  * Configurable autoplay (on app startup and/or when tracks are added)
+
+### Effects
+
+   * Graphic equalizer - 10-band and 15-band
+   * Pitch shift - Range: -2 octaves to +2 octaves
+   * Time stretch (playback rate) - Range: 0.25x to 4x
+   * Reverb - space preset and amount
+   * Delay - time, amount, feedback, and low pass cutoff
+   * Filter (up to 31 bands: Band stop / Band pass / Low pass / High pass)
+   * Dynamic control coloring to indicate unit state
+   * Option to remember sound settings ... either per track or for all tracks
+   * Save effects settings as presets ... per effects unit or all effects as a whole
+   * Recording of clips in AAC/ALAC/AIFF formats - captures applied effects
+
+### Track information
+
+   * ID3, iTunes, WMA, Vorbis Comment, ApeV2, and other metadata (when available). Option to export textual metadata as HTML/JSON.
+   * Cover art (when available). Option to export cover art as JPEG/PNG.
+   * Lyrics (when available)
+   * File system information and technical audio data
+
+### Playlist
+
+   * Grouping of tracks by artist/album/genre for convenient browsing
+   * Searching and sorting by multiple criteria (e.g. artist/title/album/disc#/track#)
+   * Type selection: Type the name of a track to try to find it
+   * Functions to conveniently crop/invert track selection, reorder tracks, and scroll through the playlist
+   
+* **Track lists:**
+   * *Favorites* list 
+   * Chronologically ordered *recently added* and *recently played* lists for added convenience.
+
+* **View:**
+   * Several built-in window layout presets, window snapping with configurable spacing, collapsible views.
+   * Save your customized window layouts as presets so you can use them again at any time
+   * Hide individual UI components, such as album art or toolbars, per your preference, to get the UI looking more like you want it.
+   * Adjust UI text font size per your preference or to compensate for a high display resolution
+
+* **Usability:**
+   * Media keys support with configurable key behavior
+   * Gesture recognition for essential player/playlist controls (trackpad/MagicMouse). Examples:
+      * Two finger vertical scroll for volume control
+   	  * Two finger horizontal scroll for seeking 
+   	  * Three finger horizontal swipe to change tracks
+   	  * Three finger vertical swipe to scroll to top/bottom of playlist
+
+   * Keyboard shortcuts and menu items for quick and convenient access to functionality. Examples:
+      * < / > keys to quickly adjust playback rate (i.e. Time stretch effects unit)
+   	  * \+ / - keys to quickly adjust pitch (i.e. Pitch shift effects unit)
+   	  * Shift/Alt+1 to increase/decrease Equalizer bass
+
+* **Customization:**
+      
+  * Configure two independent seek lengths to your liking, used by two independent sets of seek controls … either as a constant value or a percentage of track duration. For instance, set one to a short interval and set the other to a longer interval to quickly skip through large audiobooks while also being able to perform more fine-grained seeking to get to exactly where you want within the track.
+  * Click on the track time labels around the seek bar to change the display format to either hh:mm:ss or number of seconds or percentage of track duration
+  * Configure how you want the app to look/behave on startup: Autoplay, volume and effects settings on startup, window layout on startup, remembered or default playlist on startup, etc.
+  * Configure the increment/decrement for volume/pan and effects unit adjustments
+  * Configure window snapping behavior, mouse sensitivity for gestures, and more …
+  * Editors to manage all your saved custom app state, such as effects presets, bookmarks, favorites, window layouts, etc, so you can edit your saved data and delete unwanted or old data to prevent clutter
