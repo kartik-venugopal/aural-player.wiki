@@ -29,7 +29,7 @@ M3U / M3U8
 
 NOTE - Only references to the local filesystem will be read. References to online streams will be ignored.
 
-### Playback
+## Playback
 
   * Bookmarking - mark a single position or a segment loop between two track positions
   * Track segment looping - define two loop points and loop between them indefinitely
@@ -40,7 +40,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
   * "Jump to time" function - quickly skip to a specific track position
   * Configurable autoplay (on app startup and/or when tracks are added)
 
-### Effects
+## Effects
 
    * Graphic equalizer - 10-band and 15-band
    * Pitch shift - Range: -2 octaves to +2 octaves
@@ -53,31 +53,32 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * Save effects settings as presets ... per effects unit or all effects as a whole
    * Recording of clips in AAC/ALAC/AIFF formats - captures applied effects
 
-### Track information
+## Track information
 
    * ID3, iTunes, WMA, Vorbis Comment, ApeV2, and other metadata (when available). Option to export textual metadata as HTML/JSON.
    * Cover art (when available). Option to export cover art as JPEG/PNG.
    * Lyrics (when available)
    * File system information and technical audio data
 
-### Playlist
+## Playlist
 
    * Grouping of tracks by artist/album/genre for convenient browsing
    * Searching and sorting by multiple criteria (e.g. artist/title/album/disc#/track#)
    * Type selection: Type the name of a track to try to find it
    * Functions to conveniently crop/invert track selection, reorder tracks, and scroll through the playlist
    
-* **Track lists:**
+## Track lists
+
    * *Favorites* list 
    * Chronologically ordered *recently added* and *recently played* lists for added convenience.
 
-* **View:**
+## View
    * Several built-in window layout presets, window snapping with configurable spacing, collapsible views.
    * Save your customized window layouts as presets so you can use them again at any time
    * Hide individual UI components, such as album art or toolbars, per your preference, to get the UI looking more like you want it.
    * Adjust UI text font size per your preference or to compensate for a high display resolution
 
-* **Usability:**
+## Usability
    * Media keys support with configurable key behavior
    * Gesture recognition for essential player/playlist controls (trackpad/MagicMouse). Examples:
       * Two finger vertical scroll for volume control
@@ -90,7 +91,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    	  * \+ / - keys to quickly adjust pitch (i.e. Pitch shift effects unit)
    	  * Shift/Alt+1 to increase/decrease Equalizer bass
 
-* **Customization:**
+## Customization
       
   * Configure two independent seek lengths to your liking, used by two independent sets of seek controls … either as a constant value or a percentage of track duration. For instance, set one to a short interval and set the other to a longer interval to quickly skip through large audiobooks while also being able to perform more fine-grained seeking to get to exactly where you want within the track.
   * Click on the track time labels around the seek bar to change the display format to either hh:mm:ss or number of seconds or percentage of track duration
