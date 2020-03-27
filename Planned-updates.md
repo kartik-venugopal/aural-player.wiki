@@ -1,6 +1,5 @@
 The following updates are planned and will possibly be added to Aural Player
 
-* Better parsing of FLAC/Ogg/WMA metadata tags **(Work in progress)**
 * Support for audiobooks with chapters (e.g. m4b)
 * Support for more container formats - e.g. ASF, MP4, etc.
 * Support for surround sound (AC3 and DTS)
