@@ -1,5 +1,3 @@
-** Page Under Construction **
-
 # Features
   * [Supported file types](#supported-file-types)
   * [Playback](#playback)
