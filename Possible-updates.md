@@ -1,4 +1,4 @@
-The following updates are planned and will possibly be added to Aural Player
+The following updates will possibly be added to Aural Player
 
 * Support for audiobooks with chapters (e.g. m4b)
 * Support for more container formats - e.g. ASF, MP4, etc.
