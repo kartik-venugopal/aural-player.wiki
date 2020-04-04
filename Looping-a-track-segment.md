@@ -2,6 +2,11 @@
 
 You can loop a portion (or "segment") of a track indefinitely by defining a start point and end point.
 
+### Use cases
+
+  * You have a favorite portion of a track and would like to listen to it repeatedly.
+  * You're playing an informational track such as an audiobook, and would like to listen to a certain segment a few times till you have absorbed the information and are ready to move on to the next part of the track.
+
 ## Demo
 
 ![A->B Segment loop demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ABLoop.gif)
