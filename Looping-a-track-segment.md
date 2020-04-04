@@ -29,14 +29,15 @@ That's it ! Your segment loop is now defined, and will play indefinitely unless/
 
 If you would like to remove the loop, simply click the same loop control button.
 
-Note that the loop control button functions as a toggle, that can be in one of 3 states:
+## NOTE
+
+* The loop control button functions as a toggle, that can be in one of 3 states:
+
   * No loop defined
   * Start point defined
   * Start point and end point defined (i.e. loop is defined)
 
-## NOTE
-
-Alternative ways to toggle the loop function:
+* Alternative ways to toggle the loop function:
 
   * Menu item:  **Playback > Toggle A-B segment loop**
   * Keyboard shortcut: **⌘L**
