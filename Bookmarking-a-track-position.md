@@ -1,10 +1,10 @@
 ## Description
 
-You can bookmark a single track position and easily seek to that position later by choosing that bookmark from the ***Bookmarks*** menu.
+You can bookmark a track position and easily seek to that position later by choosing that bookmark from the **Bookmarks** menu.
 
 ### Use cases
 
-  * You have a favorite portion of a track and would like to mark the start of that portion/segment.
+  * You have a favorite portion of a track and would like to mark the start of that portion/segment for later repeated listening.
   * You're playing a long track such as an audiobook, and need to resume from a previous playback position without needing to remember where you left off.
 
 ## Demo
@@ -27,10 +27,9 @@ That's it ! Your new bookmark has been saved in the **Bookmarks** menu.
 
 ## NOTE
 
+* If the track you bookmarked is later renamed, moved, or deleted from the file system, the bookmark will no longer work. This is because the bookmark is mapped to the track's file system path.
+
 * Alternative ways to trigger the bookmark function:
 
   * Menu item:  **Bookmarks > Bookmark this track position**
   * Keyboard shortcut: **⌘B**
-
-* If the track you bookmarked is later renamed, moved, or deleted from the file system, the bookmark will no longer work. This is because the bookmark is mapped to the track's file system path.
-
