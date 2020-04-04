@@ -2,4 +2,4 @@
 
 ## Playback
 
-  * [Loop a track segment](#looping-a-track-segment)
+  * [Looping a track segment](https://github.com/maculateConception/aural-player/wiki/Looping-a-track-segment)
