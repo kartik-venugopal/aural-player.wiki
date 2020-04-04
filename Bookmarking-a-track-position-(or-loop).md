@@ -23,7 +23,10 @@ That's it !
 
 ## NOTE
 
-Alternative ways to trigger the function:
+* Alternative ways to trigger the function:
 
   * Menu item:  **Playback > Toggle A-B segment loop**
   * Keyboard shortcut: **⌘L**
+
+* If the track you bookmarked is later renamed, moved, or deleted from the file system, the bookmark will no longer work. This is because the bookmark is mapped to the track's file system path.
+
