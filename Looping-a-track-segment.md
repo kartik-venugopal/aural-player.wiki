@@ -4,13 +4,15 @@ You can loop a portion (or "segment") of a track indefinitely by defining a star
 
 ## Demo
 
-![A->B Segment loop demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ABLoop.gif "A->B Segment loop demo")
+![A->B Segment loop demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ABLoop.gif)
 
 ## Steps
 
 ### 1 - Define a start point
 
-Seek to the track position where you would like the loop to begin, and click the "A->B Segment loop" control button in the Player window. 
+Seek to the track position where you would like the loop to begin, and click the **"A->B Segment loop"** control button in the Player window (illustrated below).
+
+![A->B Segment loop button image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/LoopOff.png)
 
 ### 2 - Define an end point
 
