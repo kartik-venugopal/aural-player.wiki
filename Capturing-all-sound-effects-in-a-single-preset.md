@@ -1,10 +1,6 @@
-*** Page Under Construction ***
-
 ## Description
 
-You can capture all sound effects, i.e. all settings from all 6 effects units, in a single preset.
-
-The **Master** effects unit (the first tab in the Effects window) captures all sound effects in its presets. You can then later apply the saved preset from the Master unit's saved presets menu.
+You can capture all sound effects, i.e. all settings from all 6 effects units, in a single preset. You can then later apply the saved preset from the Master unit's saved presets menu.
 
 ### Use cases
 
@@ -12,7 +8,7 @@ The **Master** effects unit (the first tab in the Effects window) captures all s
 
 ## Demo
 
-![ demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/MasterPreset.gif "demo")
+![Capturing all sound effects in a single preset demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SavingMasterPreset.gif "demo")
 
 ## Steps
 
@@ -34,6 +30,6 @@ That's it ! Your new preset has been saved in the Master effects unit's presets 
 
 ## NOTE
 
-The Master effects unit is special in that it captures settings from all other "slave" effects units in its presets, including whether or not each of those units is active or bypassed. 
+The Master effects unit is special in that it captures settings from all other _"slave"_ effects units in its presets, including whether or not each of those units is active or bypassed. 
 
 By contrast, when you save a preset in other effects units (eg. EQ or Pitch), only the settings of that individual unit are saved and don't include the active / bypassed state of the unit.
