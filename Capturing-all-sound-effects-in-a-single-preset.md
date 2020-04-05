@@ -8,7 +8,7 @@ You can capture all sound effects, i.e. all settings from all 6 effects units, i
 
 ## Demo
 
-![Capturing all sound effects in a single preset demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SavingMasterPreset.gif "demo")
+![Capturing all sound effects in a single preset demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SavingMasterPreset.gif)
 
 ## Steps
 
