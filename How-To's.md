@@ -18,6 +18,8 @@
 ## Playlist
 
   * [Saving a custom playlist to an M3U file](https://github.com/maculateConception/aural-player/wiki/Saving-a-custom-playlist-to-an-M3U-file)
+  * [Searching the playlist](https://github.com/maculateConception/aural-player/wiki/Searching-the-playlist)
+
 
 ## Track lists
 
