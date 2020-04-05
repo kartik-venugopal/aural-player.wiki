@@ -34,6 +34,10 @@ This state indicates that the effects unit is active but has been suppressed by 
 
 The net effect is that this effects unit will behave as if it has been bypassed and will not alter the sound of the player.
 
+### NOTE:  Dynamic control coloring
+
+Note that the sliders and other controls of an effects unit will dynamically change their coloring to indicate the unit's current state. For example, the controls of an active unit will be colored green.
+
 ### Disabling all effects
 
 Because the Master effects unit functions as a "master switch" for all effects, you can quickly and easily disable all effects by simply bypassing the Master unit, i.e. toggling its switch to the Bypassed state.
