@@ -8,8 +8,8 @@ You can choose which output device Aural Player sends its audio output to.
 
 ## Steps
 
-In the Aural Player's main menu bar, go to:
+In the Aural Player's main menu bar, go to:  **Sound > Output Device**
 
-**Sound > Output Device**
+Choose from the list of available output devices.
 
-Choose from the list of available output devices. That's it !
+That's it !
