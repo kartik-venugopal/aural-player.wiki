@@ -1,7 +1,7 @@
 *** Page Under Construction ***
 
   * [Changing the audio output device](https://github.com/maculateConception/aural-player/wiki/Changing-the-audio-output-device)
-  * [Viewing detailed track info](https://github.com/maculateConception/aural-player/wiki/Changing-the-audio-output-device)
+  * [Viewing detailed track info](https://github.com/maculateConception/aural-player/wiki/Viewing-detailed-track-info)
 
 ## Playback
 
@@ -21,4 +21,5 @@
 
 ## Track lists
 
-  * [Playing a recently played track](https://github.com/maculateConception/aural-player/wiki/Saving-a-custom-playlist-to-an-M3U-file)
+  * [Playing a recently played track](https://github.com/maculateConception/aural-player/wiki/Playing-a-recently-played-track)
+  * [Adding tracks to the Favorites list](https://github.com/maculateConception/aural-player/wiki/Adding-tracks-to-the-Favorites-list)
