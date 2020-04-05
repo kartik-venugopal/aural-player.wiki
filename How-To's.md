@@ -10,4 +10,5 @@
 
 ## Effects
 
+  * [Enabling and disabling sound effects](https://github.com/maculateConception/aural-player/wiki/Enabling-and-disabling-sound-effects)
   * [Capturing all sound effects in a single preset](https://github.com/maculateConception/aural-player/wiki/Capturing-all-sound-effects-in-a-single-preset)
