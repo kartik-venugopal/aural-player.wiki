@@ -22,7 +22,7 @@ An effects unit can be in one of 3 states, as indicated by its color:
 
 #### Bypassed  ![Bypassed state button image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/BypassedUnit.png)
 
-This state indicates that the effects unit has been bypassed and will not alter the sound of the player.
+This state indicates that the effects unit has been bypassed, i.e. it is inactive, and will not alter the sound of the player.
 
 #### Active  ![Active state button image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ActiveUnit.png)
 
