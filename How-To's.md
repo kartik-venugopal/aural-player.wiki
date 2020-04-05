@@ -15,4 +15,4 @@
 
 ## Playlist
 
-  * [Saving a playlist to an M3U file](https://github.com/maculateConception/aural-player/wiki/Enabling-and-disabling-sound-effects)
+  * [Saving a custom playlist to an M3U file](https://github.com/maculateConception/aural-player/wiki/Enabling-and-disabling-sound-effects)
