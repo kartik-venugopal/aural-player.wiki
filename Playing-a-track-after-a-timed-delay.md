@@ -2,7 +2,9 @@
 
 ## Description
 
-You can introduce a timed delay before the playback of a track, and specify either the length/duration of the delay or a specific time when playback should start.
+You can introduce a timed delay before the playback of a track, and specify either the length/duration of the delay or a specific time when playback should start. The player will then start a countdown, informing you when it will begin playing the track.
+
+You can either choose a preset time delay or specify your own (up to 24 hours from the current time).
 
 ### Use cases
 
