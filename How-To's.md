@@ -9,6 +9,7 @@
   * [Bookmarking a track position](https://github.com/maculateConception/aural-player/wiki/Bookmarking-a-track-position)
   * [Looping a track segment](https://github.com/maculateConception/aural-player/wiki/Looping-a-track-segment)
   * [Playing a track after a timed delay](https://github.com/maculateConception/aural-player/wiki/Playing-a-track-after-a-timed-delay)
+  * [Inserting silent gaps around tracks](https://github.com/maculateConception/aural-player/wiki/Inserting-silent-gaps-around-tracks)
 
 ## Effects
 
