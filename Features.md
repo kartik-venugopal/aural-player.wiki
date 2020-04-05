@@ -60,6 +60,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
 
 ## Playlist
 
+   * Save to / load from standard M3U playlist files
    * Grouping of tracks by artist/album/genre for convenient browsing
    * Searching and sorting by multiple criteria (e.g. artist/title/album/disc#/track#)
    * Type selection: Type the name of a track to try to find it
