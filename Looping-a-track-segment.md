@@ -25,9 +25,9 @@ Seek to the track position where you would like the loop to end, and click the s
 
 That's it ! Your segment loop is now defined, and will play indefinitely unless/until the loop is removed.
 
-### Removing the segment loop
+### Removing the loop
 
-If you would like to remove the loop, simply click the same loop control button.
+To remove the loop, simply click the same loop control button.
 
 ## NOTE
 
@@ -39,5 +39,5 @@ If you would like to remove the loop, simply click the same loop control button.
 
 * Alternative ways to toggle the loop function:
 
-  * Menu item:  **Playback > Toggle A-B segment loop**
+  * Menu:  **Playback > Toggle A-B segment loop**
   * Keyboard shortcut: **⌘L**
