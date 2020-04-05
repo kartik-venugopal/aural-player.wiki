@@ -4,7 +4,7 @@
 
 ## Playback
 
-  * [Playing or repeating a single track group](https://github.com/maculateConception/aural-player/wiki/https://github.com/maculateConception/aural-player/wiki/Bookmarking-a-track-position)
+  * [Playing or repeating a single track group](https://github.com/maculateConception/aural-player/wiki/Playing-or-repeating-a-single-track-group)
   * [Bookmarking a track position](https://github.com/maculateConception/aural-player/wiki/https://github.com/maculateConception/aural-player/wiki/Bookmarking-a-track-position)
   * [Looping a track segment](https://github.com/maculateConception/aural-player/wiki/Looping-a-track-segment)
   * [Playing a track after a timed delay](https://github.com/maculateConception/aural-player/wiki/Playing-a-track-after-a-timed-delay)
@@ -16,4 +16,4 @@
 
 ## Playlist
 
-  * [Saving a custom playlist to an M3U file](https://github.com/maculateConception/aural-player/wiki/Enabling-and-disabling-sound-effects)
+  * [Saving a custom playlist to an M3U file](https://github.com/maculateConception/aural-player/wiki/Saving-a-custom-playlist-to-an-M3U-file)
