@@ -18,3 +18,16 @@ The following is a list of gestures recognized by Aural Player.
 | Seek forward | 2 finger swipe right | (Horizontal) Scroll right |
 | Previous track | 3 finger swipe left | Back button |
 | Next track | 3 finger swipe right | Forward button |
+
+### Playlist functions
+
+#### NOTE - To perform these functions, ensure that the mouse cursor is over the playlist window first.
+
+| Function  | Trackpad / Magic Mouse gesture | Mouse gesture |
+------------|--------------------------------|---------------------|
+| Scroll up | 2 finger scroll up | (Vertical) Scroll up |
+| Scroll down | 2 finger scroll down | (Vertical) Scroll down |
+| Scroll to top | 3 finger swipe up | (None) |
+| Scroll to bottom | 3 finger swipe down | (None) |
+| Previous playlist view tab | 3 finger swipe left | Back button |
+| Next playlist view tab | 3 finger swipe right | Forward button |
