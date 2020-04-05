@@ -18,16 +18,16 @@ ID3 (v1, v2.3, v2.4), iTunes, WMA, Vorbis Comment, ApeV2.
 
 Click the **"Detailed information about playing track"** function button on the right edge of the player window. A popover will be displayed, attached to the function button.
 
-The steps mentioned above are for the currently playing track. To view info for any arbitrary playlist track, see [this section](#for-tracks-not-playing).
+The steps mentioned above are for the currently playing track. To view info for any arbitrary playlist track, see [the bottom section of this page](#for-tracks-that-are-not-currently-playing).
 
-### NOTE
+## NOTE
 
-#### Alternative ways to trigger the function:
+### Alternative ways to trigger the function:
 
   * Menu:  **Playback > Detailed playing track info**
   * Keyboard shortcut: **⌘I**
 
-#### For tracks that are not currently playing
+### For tracks that are not currently playing
 
 ![Viewing detailed track info from playlist image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DetailedInfo-Playlist.png)
 
