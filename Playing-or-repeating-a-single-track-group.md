@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playback&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playing or repeating a single track group**
+
 ## Description
 
 You can play and/or repeat a single track group (representing one artist, album, or genre) from the playlist, as opposed to playing the entire playlist.
