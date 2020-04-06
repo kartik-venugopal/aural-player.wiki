@@ -28,10 +28,3 @@ That's it !
 2 - Select the desired delay / time
 
 That's it !
-
-## NOTE
-
-Alternative ways to trigger the function:
-
-  * Menu item:  **Playback > Toggle A-B segment loop**
-  * Keyboard shortcut: **⌘L**
