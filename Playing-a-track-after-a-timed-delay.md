@@ -1,3 +1,5 @@
+[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playback&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playing a track after a timed delay
+
 ## Description
 
 You can introduce a timed delay before the playback of a track, and specify either the length/duration of the delay or a specific time when playback should start. The player will then start a countdown, informing you when it will begin playing the track.
