@@ -13,18 +13,36 @@ You can either choose a preset time delay or specify your own (up to 24 hours fr
   * You need time to get to a dance floor before a track plays.
   * More generally, you need to perform some kind of preparation before the track plays, perhaps in front of an audience or at an event.
 
-## Demo
+## Choosing a preset time interval
 
-![ demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DelayedPlayback.gif "demo")
+### Demo
 
-## Steps (preset time interval)
+![Delayed playback with preset interval demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DelayedPlayback-PresetInterval.gif)
 
-That's it !
+### Steps
 
-## Steps (custom time interval)
+Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Play this track after timed delay"**.
 
-1 - Bring up the Custom time delay dialog
+In the sub-menu that pops up, choose a preset time interval. 
 
-2 - Select the desired delay / time
+The delay countdown will then begin, indicated in the player window.
 
-That's it !
+## Choosing a custom time interval
+
+### Demo
+
+![Delayed playback with custom interval demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DelayedPlayback-CustomInterval.gif)
+
+### Steps
+
+**1 - Bring up the Delayed Playback dialog.**
+
+Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Play this track after timed delay"**.
+
+In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
+
+**2 - Choose the "After delay" radio button option.**
+
+**3 - In the time interval stepper field, enter your desired delay interval and click "Ok"**
+
+The delay countdown will then begin, indicated in the player window.
