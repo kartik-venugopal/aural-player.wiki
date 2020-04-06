@@ -11,6 +11,7 @@ You can either choose a preset gap time or specify your own (up to 24 hours).
 ### Use cases
 
   * You like periods of quiet time between tracks
+  * You're listening to an audiobook, and need time to absorb information between chapters
   * You need time to perform some preparation between tracks
 
 ### There are 3 ways to do this
