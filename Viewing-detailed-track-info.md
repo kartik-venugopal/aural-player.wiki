@@ -1,7 +1,5 @@
 **[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Viewing detailed track info**
 
-*** Page Under Construction ***
-
 ## Description
 
 You can view detailed track information / metadata (eg. artist & album info), including cover art and lyrics if such metadata is present within the track's file.
