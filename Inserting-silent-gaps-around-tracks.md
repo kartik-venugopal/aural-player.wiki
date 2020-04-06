@@ -1,0 +1,72 @@
+[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playback&nbsp;&nbsp;&gt;&nbsp;&nbsp;Inserting silent gaps around tracks
+
+## Description
+
+You can introduce timed gaps of silence before / after the playback of tracks. This can be done on a per-track basis or globally (for all tracks).
+
+You can either choose a preset gap time or specify your own (up to 24 hours).
+
+### Use cases
+
+  * You like periods of quiet time between tracks
+  * You need time to perform some preparation between tracks
+
+### There are 3 ways to do this
+
+  * [Per track: Choosing a preset time interval](#choosing-a-preset-time-interval)
+  * [Per track: Specifying a custom time interval](#specifying-a-custom-time-interval)
+  * [Global: Setting a user preference](#setting-a-clock-time)
+
+## Choosing a preset time interval
+
+### Demo
+
+![Silent gaps with preset interval demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SilentGaps-Preset.gif)
+
+### Steps
+
+Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Insert silent gaps around track"**.
+
+In the sub-menu that pops up, choose a preset time interval. 
+
+The playlist window will indicate the gaps as horizontal bars around the track, along with their durations.
+
+## Specifying a custom time interval
+
+### Demo
+
+![Silent gaps with custom interval demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SilentGaps-Custom.gif)
+
+### Steps
+
+**1 - Bring up the Silent Gaps dialog.**
+
+Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Insert silent gaps around track"**.
+
+In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
+
+**2 - Choose the "After delay" radio button option.**
+
+**3 - In the time interval stepper field, enter your desired delay interval and click "Ok"**
+
+The playlist window will indicate the gaps as horizontal bars around the track, along with their durations.
+
+## Specifying a clock time
+
+### Demo
+
+![Delayed playback with clock time demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DelayedPlayback-ClockTime.gif)
+
+### Steps
+
+**1 - Bring up the Delayed Playback dialog.**
+
+Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Play this track after timed delay"**.
+
+In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
+
+**2 - Choose the "At time" radio button option.**
+
+**3 - In the clock field, move the clock's hands to your desired time and click "Ok"**
+
+The delay countdown will then begin, indicated in the player window.
