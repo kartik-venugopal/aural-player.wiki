@@ -55,7 +55,7 @@ The playlist window will indicate the gaps as horizontal bars around the track, 
 
 ### Demo
 
-![Delayed playback with clock time demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DelayedPlayback-ClockTime.gif)
+![Global silent gaps demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SilentGaps-Global.gif)
 
 ### Steps
 
