@@ -14,25 +14,40 @@ ID3 (v1, v2.3, v2.4), iTunes, WMA, Vorbis Comment, ApeV2.
 
 **NOTE** - Because of the large number of tags, multiple versions, inconsistencies among different audio players and tagging apps, custom tags, and new tags being added to tag specs, not all tags may be optimally displayed / formatted.
 
-## Demo
+### There are 2 ways to do this
+
+  * [From the player window (for the playing track)](#from-the-player-window-for-the-playing-track)
+  * [From the playlist window (for any track in the playlist)](#from-the-playlist-window-for-any-track-in-the-playlist)
+
+## From the player window (for the playing track)
+
+### Demo
 
 ![Viewing detailed track info demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DetailedInfo.gif)
 
-## Steps
+### Steps
 
-Click the **"Detailed information about playing track"** function button on the right edge of the player window. A popover will be displayed, attached to the function button.
+Click the **"Detailed information about playing track"** function button on the right edge of the player window (button illustrated below).
 
-The steps mentioned above are for the currently playing track. To view info for any arbitrary playlist track, see [the bottom section of this page](#for-tracks-that-are-not-currently-playing).
+![Detailed track info button icon](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DetailedInfoButton.png)
 
-## NOTE
+A popover will be displayed, attached to the function button. The information in the popover is divided into categories and physically separated into various tabs. You may also export this track metadata if you wish.
 
-### Alternative ways to trigger the function:
+### NOTE
+
+#### Alternative ways to trigger the function:
 
   * Menu:  **Playback > Detailed playing track info**
   * Keyboard shortcut: **⌘I**
 
-### For tracks that are not currently playing
+## From the playlist window (for any track in the playlist)
 
-![Viewing detailed track info from playlist image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DetailedInfo-Playlist.png)
+### Demo
+
+![Viewing detailed track info from playlist demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DetailedInfo-FromPlaylist.gif)
+
+### Steps
 
 Right-click on the track within the playlist, and choose **"Get detailed track info"** from the context menu that pops up.
+
+A popover will be displayed, attached to the playlist item for the relevant track. The information in the popover is divided into categories and physically separated into various tabs. You may also export this track metadata if you wish.
