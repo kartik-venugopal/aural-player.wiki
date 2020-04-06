@@ -2,7 +2,7 @@
 
 ## Description
 
-You can view detailed track information / metadata (eg. artist & album info), including cover art and lyrics if such metadata is present within the track's file.
+You can view detailed track information / metadata (eg. artist & album info), including cover art and lyrics, if such metadata is present within the track's file.
 
 Aural Player will also display basic file system and technical audio data related to the file.
 
