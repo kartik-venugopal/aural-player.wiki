@@ -59,10 +59,6 @@ Within the dialog, you can set a gap before and/or after playback of the selecte
 
 Set the duration and persistence options for the gaps, as desired, and click **"Ok"**
 
-**3 - In the time interval stepper field, enter your desired delay interval and click "Ok"**
-
-The playlist window will indicate the gaps as horizontal bars around the track, along with their durations.
-
 ## Global: Setting a user preference
 
 ### Demo
@@ -71,14 +67,12 @@ The playlist window will indicate the gaps as horizontal bars around the track, 
 
 ### Steps
 
-**1 - Bring up the Delayed Playback dialog.**
+**1 - Bring up the Preferences dialog.**
 
-Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Play this track after timed delay"**.
+From the main menu bar, go to **Aural > Preferences**. This will bring up the **Preferenes** dialog.
 
-In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
+**2 - Switch to the "Playback" tab.**
 
-**2 - Choose the "At time" radio button option.**
+**3 - Select the checkbox titled "Insert a silent gap between tracks", and set a desired gap duration.
 
-**3 - In the clock field, move the clock's hands to your desired time and click "Ok"**
-
-The delay countdown will then begin, indicated in the player window.
+NOTE - These global playback gaps will not be indicated in the playlist as they do when gaps are inserted for individual tracks.
