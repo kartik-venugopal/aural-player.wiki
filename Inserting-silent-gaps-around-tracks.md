@@ -89,7 +89,7 @@ NOTE - These global playback gaps will not be indicated in the playlist as they 
 
 **1 - Bring up the Playback Gaps dialog.**
 
-Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Edit silent gaps around track"**. This will bring up a dialog.
+Right-click on the desired track in the playlist, and from the context menu that pops up, click on **"Edit silent gaps around track"**. This will bring up a dialog.
 
 **2 - Within the dialog, edit your gap settings and click "Ok"**
 
@@ -100,4 +100,4 @@ Right-click on the desired track in the playlist, and from the context menu that
 ![Removing silent gaps demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SilentGaps-Removing.gif)
 ### Steps
 
-Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Remove silent gaps around track"**. This will remove the previously added gaps.
+Right-click on the desired track in the playlist, and from the context menu that pops up, click on **"Remove silent gaps around track"**. This will remove the previously added gaps.
