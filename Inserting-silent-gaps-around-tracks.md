@@ -16,11 +16,11 @@ You can either choose a preset gap time or specify your own (up to 24 hours).
 
 ### There are 3 ways to do this
 
-  * [Per track: Choosing a preset time interval](#choosing-a-preset-time-interval)
-  * [Per track: Specifying a custom time interval](#specifying-a-custom-time-interval)
-  * [Global: Setting a user preference](#setting-a-clock-time)
+  * [Per track: Choosing a preset time interval](#per-track-choosing-a-preset-time-interval)
+  * [Per track: Specifying a custom time interval](#per-track-specifying-a-custom-time-interval)
+  * [Global: Setting a user preference](#global-setting-a-user-preference)
 
-## Choosing a preset time interval
+## Per track: Choosing a preset time interval
 
 ### Demo
 
@@ -34,7 +34,7 @@ In the sub-menu that pops up, choose a preset time interval.
 
 The playlist window will indicate the gaps as horizontal bars around the track, along with their durations.
 
-## Specifying a custom time interval
+## Per track: Specifying a custom time interval
 
 ### Demo
 
@@ -54,7 +54,7 @@ In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
 
 The playlist window will indicate the gaps as horizontal bars around the track, along with their durations.
 
-## Specifying a clock time
+## Global: Setting a user preference
 
 ### Demo
 
