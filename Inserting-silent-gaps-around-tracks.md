@@ -13,7 +13,7 @@ You can decide how long a silent gap persists within the playlist. Options inclu
   * **One time only:** The gap will be activated only once, and will automatically be removed from the playlist after that.
   * **Persistent across app launches (default option):** The gap will persist till you remove it.
 
-You can also [edit](#editing-gaps-per-track) or [remove](#removing-gaps-per-track) gaps once they are set.
+You can also [edit](#editing-gaps) or [remove](#removing-gaps) gaps on individual tracks once they are set.
 
 ### Use cases
 
@@ -79,7 +79,7 @@ From the main menu bar, go to **Aural > Preferences**. This will bring up the **
 
 NOTE - These global playback gaps will not be indicated in the playlist as they do when gaps are inserted for individual tracks.
 
-## Editing gaps (per track)
+## Editing gaps
 
 ### Demo
 
@@ -93,7 +93,7 @@ Right-click on the desired track in the playlist, and from the context menu that
 
 **2 - Within the dialog, edit your gap settings and click "Ok"**
 
-## Removing gaps (per track)
+## Removing gaps
 
 ### Demo
 
