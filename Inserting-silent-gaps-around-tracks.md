@@ -6,7 +6,12 @@
 
 You can introduce timed gaps of silence before / after the playback of tracks. This can be done on a per-track basis or globally (for all tracks).
 
-You can either choose a preset gap time or specify your own (up to 24 hours).
+You can either choose a preset gap duration or specify your own (up to 24 hours).
+
+You can also decide how long a silent gap persists within the playlist. Options include:
+  * **Till app exits:** The gap will persist as long as the app is open. Once it exits, it will not be remembered the next time you launch the app.
+  * **One time only:** The gap will be activated only once, and will automatically be removed from the playlist after that.
+  * **Persistent across app launches (default option):** The gap will persist till you remove it.
 
 ### Use cases
 
@@ -42,13 +47,17 @@ The playlist window will indicate the gaps as horizontal bars around the track, 
 
 ### Steps
 
-**1 - Bring up the Silent Gaps dialog.**
+**1 - Bring up the Playback Gaps dialog.**
 
 Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Insert silent gaps around track"**.
 
 In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
 
-**2 - Choose the "After delay" radio button option.**
+**2 - Set gaps as desired.**
+
+Within the dialog, you can set a gap before and/or after playback of the selected track by selecting the relevant checkboxes.
+
+Set the duration and persistence options for the gaps, as desired, and click **"Ok"**
 
 **3 - In the time interval stepper field, enter your desired delay interval and click "Ok"**
 
