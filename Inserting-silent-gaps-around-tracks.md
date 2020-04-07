@@ -34,6 +34,10 @@ In the sub-menu that pops up, choose a preset time interval.
 
 The playlist window will indicate the gaps as horizontal bars around the track, along with their durations.
 
+### Alternative ways to trigger this function
+
+Menu: **Playlist > Insert silent gaps around selected track**
+
 ## Per track: Specifying a custom time interval
 
 ### Demo
@@ -53,6 +57,10 @@ In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
 Within the dialog, you can set a gap before and/or after playback of the selected track by selecting the relevant checkboxes.
 
 Set the duration and persistence options for the gaps, as desired, and click **"Ok"**
+
+### Alternative ways to trigger this function
+
+Menu: **Playlist > Insert silent gaps around selected track**
 
 ## Global: Setting a user preference
 
@@ -86,11 +94,20 @@ Right-click on the desired track in the playlist, and from the context menu that
 
 **2 - Within the dialog, edit your gap settings and click "Ok"**
 
+### Alternative ways to trigger this function
+
+Menu: **Playlist > Edit silent gaps around selected track**
+
 ## Removing gaps
 
 ### Demo
 
 ![Removing silent gaps demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SilentGaps-Removing.gif)
+
 ### Steps
 
 Right-click on the desired track in the playlist, and from the context menu that pops up, click on **"Remove silent gaps around track"**. This will remove the previously added gaps.
+
+### Alternative ways to trigger this function
+
+Menu: **Playlist > Remove silent gaps around selected track**
