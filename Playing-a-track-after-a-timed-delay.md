@@ -1,10 +1,12 @@
-[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playback&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playing a track after a timed delay
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playback&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playing a track after a timed delay**
 
 ## Description
 
 You can introduce a timed delay before the playback of a track, and specify either the length/duration of the delay or a specific time when playback should start. The player will then start a countdown, informing you when it will begin playing the track.
 
 You can either choose a preset time delay or specify your own (up to 24 hours from the current time).
+
+Once a delay countdown starts, if you change your mind, you can skip the delay and play the track immediately, or stop playback.
 
 ### Use cases
 
@@ -72,3 +74,25 @@ In the sub-menu that pops up, click on **Custom**. This will bring up a dialog.
 **3 - In the clock field, move the clock's hands to your desired time and click "Ok"**
 
 The delay countdown will then begin, indicated in the player window.
+
+## Playing the track immediately
+
+### Demo
+
+![Immediate playback skipping delay demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/DelayedPlayback-PlayImmediately.gif)
+
+### Steps
+
+Simply click the "Play" control button in the player window (button illustrated below).
+
+![Play button icon](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/PlayButton.png)
+
+## Stopping playback
+
+### Demo
+
+![Stop playback menu item image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/StopPlayback-Menu.png)
+
+### Steps
+
+From the main menu bar, go to **Playback > Stop**.
