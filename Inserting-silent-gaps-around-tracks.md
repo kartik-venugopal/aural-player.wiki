@@ -13,7 +13,7 @@ You can decide how long a silent gap persists within the playlist. Options inclu
   * **One time only:** The gap will be activated only once, and will automatically be removed from the playlist after that.
   * **Persistent across app launches (default option):** The gap will persist till you remove it.
 
-You can also edit or remove gaps once they are set.
+You can also [edit](#editing-gaps-per-track) or [remove](#removing-gaps-per-track) gaps once they are set.
 
 ### Use cases
 
@@ -71,10 +71,34 @@ Set the duration and persistence options for the gaps, as desired, and click **"
 
 **1 - Bring up the Preferences dialog.**
 
-From the main menu bar, go to **Aural > Preferences**. This will bring up the **Preferenes** dialog.
+From the main menu bar, go to **Aural > Preferences**. This will bring up the **Preferences** dialog.
 
 **2 - Switch to the "Playback" tab.**
 
 **3 - Select the checkbox titled "Insert a silent gap between tracks", and set a desired gap duration.
 
 NOTE - These global playback gaps will not be indicated in the playlist as they do when gaps are inserted for individual tracks.
+
+## Editing gaps (per track)
+
+### Demo
+
+![Editing silent gaps demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SilentGaps-Editing.gif)
+
+### Steps
+
+**1 - Bring up the Playback Gaps dialog.**
+
+Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Edit silent gaps around track"**. This will bring up a dialog.
+
+**2 - Within the dialog, edit your gap settings and click "Ok"**
+
+## Removing gaps (per track)
+
+### Demo
+
+![Removing silent gaps demo GIF](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SilentGaps-Removing.gif)
+
+### Steps
+
+Right-click on the desired track in the playlist, and from the context menu that pops up, hover over **"Remove silent gaps around track"**. This will remove the previously added gaps.
