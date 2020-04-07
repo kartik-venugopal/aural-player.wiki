@@ -75,7 +75,7 @@ From the main menu bar, go to **Aural > Preferences**. This will bring up the **
 
 **2 - Switch to the "Playback" tab.**
 
-**3 - Select the checkbox titled "Insert a silent gap between tracks", and set a desired gap duration.
+**3 - Select the checkbox titled "Insert a silent gap between tracks", and set a desired gap duration.**
 
 NOTE - These global playback gaps will not be indicated in the playlist as they do when gaps are inserted for individual tracks.
 
