@@ -8,10 +8,12 @@ You can introduce timed gaps of silence before / after the playback of tracks. T
 
 You can either choose a preset gap duration or specify your own (up to 24 hours).
 
-You can also decide how long a silent gap persists within the playlist. Options include:
+You can decide how long a silent gap persists within the playlist. Options include:
   * **Till app exits:** The gap will persist as long as the app is open. Once it exits, it will not be remembered the next time you launch the app.
   * **One time only:** The gap will be activated only once, and will automatically be removed from the playlist after that.
   * **Persistent across app launches (default option):** The gap will persist till you remove it.
+
+You can also edit or remove gaps once they are set.
 
 ### Use cases
 
