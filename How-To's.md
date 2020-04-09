@@ -1,5 +1,3 @@
-*** Page Under Construction ***
-
   * [Changing the audio output device](https://github.com/maculateConception/aural-player/wiki/Changing-the-audio-output-device)
   * [Viewing detailed track info](https://github.com/maculateConception/aural-player/wiki/Viewing-detailed-track-info)
 
