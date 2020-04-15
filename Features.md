@@ -66,6 +66,14 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * Searching and sorting by multiple criteria (e.g. artist/title/album/disc#/track#)
    * Type selection: Type the name of a track to try to find it
    * Functions to conveniently crop/invert track selection, reorder tracks, and scroll through the playlist
+
+## Chapters support
+
+   * Playback - play, replay, previous, next, loop
+   * Chapters list window for convenient access to all chapter-related functions
+   * Metadata - title, start time, and duration displayed.
+   * Current chapter marker in chapters list, player displays current chapter title
+   * Type selection and search for chapters by title
    
 ## Track lists
 
