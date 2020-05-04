@@ -5,7 +5,7 @@
   * [Playlist](#playlist)
   * [Track information](#track-information)
   * [Track lists](#track-lists)
-  * [View](#view)
+  * [UI](#ui)
   * [Usability](#usability)
   * [Customization](#customization)
 
