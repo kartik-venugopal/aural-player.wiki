@@ -80,9 +80,10 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * *Favorites* list 
    * Chronologically ordered *recently added* and *recently played* lists for added convenience.
 
-## View
-   * Several built-in window layout presets, window snapping with configurable spacing, collapsible views.
-   * Save your customized window layouts as presets so you can use them again at any time
+## UI
+   * Fully customizable color scheme. Use built-in schemes or create and save your own.
+   * Several built-in window layouts. Save your customized layouts for reuse.
+   * Window snapping with configurable spacing.
    * Hide individual UI components, such as album art or toolbars, per your preference, to get the UI looking more like you want it.
    * Adjust UI text font size per your preference or to compensate for a high display resolution
 
@@ -106,4 +107,4 @@ NOTE - Only references to the local filesystem will be read. References to onlin
   * Configure how you want the app to look/behave on startup: Autoplay, volume and effects settings on startup, window layout on startup, remembered or default playlist on startup, etc.
   * Configure the increment/decrement for volume/pan and effects unit adjustments
   * Configure window snapping behavior, mouse sensitivity for gestures, and more …
-  * Editors to manage all your saved custom app state, such as effects presets, bookmarks, favorites, window layouts, etc, so you can edit your saved data and delete unwanted or old data to prevent clutter
+  * Editors to manage all your saved custom app state, such as effects presets, bookmarks, favorites, window layouts, etc, so you can edit your saved data and delete unwanted or old data to prevent clutter.
