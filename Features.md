@@ -20,7 +20,7 @@
 <sup>**</sup> <sub>Aural Player will detect and automatically transcode (i.e. convert) the file, prior to playback, leaving the original file unmodified. Metadata, including cover art, will be read and displayed, if available. This whole process is seamless and effortless to the user.</sub>
 
 ### Container formats
-M4A, OGG, Matroska Audio (MKA), CAF (Core Audio Format)
+M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF)
 
 ### Playlist files
 M3U / M3U8
