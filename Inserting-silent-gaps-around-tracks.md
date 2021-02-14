@@ -8,6 +8,8 @@ You can either choose a preset gap duration or specify your own (up to 24 hours)
 
 You can also [edit](#editing-gaps) or [remove](#removing-gaps) gaps on individual tracks once they are set.
 
+### NOTE - This feature was removed in v2.3.0, so only app versions until v.2.2.0 have it.
+
 ### Use cases
 
   * You like periods of quiet time between tracks
