@@ -8,6 +8,8 @@ You can either choose a preset time delay or specify your own (up to 24 hours fr
 
 Once a delay countdown starts, if you change your mind, you can skip the delay and play the track immediately, or stop playback.
 
+### NOTE - This feature was removed in v2.3.0, so only app versions until v.2.2.0 have it.
+
 ### Use cases
 
   * You want to synchronize track playback with a certain time/event, e.g. midnight on new year's eve / birthday
