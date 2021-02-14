@@ -33,8 +33,6 @@ NOTE - Only references to the local filesystem will be read. References to onlin
   * Track segment looping - define two loop points and loop between them indefinitely
   * Bookmarking - mark a single position or a segment loop
   * Specify 2 different custom seek lengths (fine-grained and coarse-grained seeking)
-  * Insert timed gaps of silence (up to 24 hours) before/after tracks ... either per track or for all tracks
-  * Delayed track playback, with up to a 24 hour delay
   * Option to remember last playback position ... either per track or for all tracks
   * "Jump to time" function - quickly skip to a specific track position
   * Configurable autoplay (on app startup and/or when tracks are added)
