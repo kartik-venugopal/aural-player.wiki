@@ -13,11 +13,15 @@
 
 ### Audio formats
   * Supported natively - MP3, AAC, ALAC, FLAC<sup>*</sup>, AIFF/AIFC, AC3, WAV, and other Core Audio formats. See [entire list](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html).
-  * Supported via transcoding<sup>**</sup> - Vorbis, Opus, Windows Media Audio (WMA), Monkey's Audio (APE), MP2, WavPack (WV), Musepack (MPC), DSD Streaming File (DSF), and Digital Theater Systems (DTS)
+  * Supported via transcoding<sup>**</sup> - Vorbis, Opus, Monkey's Audio (APE), True Audio (TTA), DSD Streaming File (DSF), Tom's lossless Audio Kompressor (TAK)<sup>***</sup>, Real Audio<sup>****</sup>, Windows Media Audio (WMA), WavPack (WV), Musepack (MPC), and Digital Theater Systems (DTS)
 
 <sup>*</sup> <sub>FLAC is natively supported on macOS High Sierra and later versions, and is supported via transcoding on macOS Sierra and older versions.</sub>
    
-<sup>**</sup> <sub>Aural Player will detect and automatically transcode (i.e. convert) the file, prior to playback, leaving the original file unmodified. Metadata, including cover art, will be read and displayed, if available. This whole process is seamless and effortless to the user.</sub>
+<sup>**</sup> <sub>Aural Player will detect and automatically transcode (i.e. convert) the file to a quality-equivalent format (e.g. WMA -> AAC), prior to playback, leaving the original file unmodified. Metadata, including cover art, will be read and displayed, if available. This whole process is seamless and effortless to the user.</sub>
+
+<sup>***</sup> <sub>Not all codec variants of TAK are supported (limited by FFmpeg's TAK support)</sub>
+
+<sup>****</sup> <sub>Supported codecs are: RealAudio 1.0 (14.4K), RealAudio 2.0 (28.8K), RealAudio Lossless, RealAudio SIPR / ACELP.NET, and RealAudio G2 (Cook / Cooker / Gecko).</sub>
 
 ### Container formats
 M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF)
