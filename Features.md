@@ -91,11 +91,11 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * Chronologically ordered *recently added* and *recently played* lists for added convenience.
 
 ## UI
+   * Fully customizable font scheme (font face and size) for text and headings. Use built-in schemes or create and save your own.
    * Fully customizable color scheme. Use built-in schemes or create and save your own.
    * Several built-in window layouts. Save your customized layouts for reuse.
    * Window snapping with configurable spacing.
    * Hide individual UI components, such as album art or toolbars, per your preference, to get the UI looking more like you want it.
-   * Adjust UI text font size per your preference or to compensate for a high display resolution
 
 ## Usability
    * Media keys support with configurable key behavior
