@@ -5,6 +5,7 @@
   * [Playlist](#playlist)
   * [Track information](#track-information)
   * [Track lists](#track-lists)
+  * [Visualizer](#visualizer)
   * [UI](#ui)
   * [Usability](#usability)
   * [Customization](#customization)
@@ -90,6 +91,11 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * *Favorites* list 
    * Chronologically ordered *recently added* and *recently played* lists for added convenience.
 
+## Visualizer
+   * 3 different visualizations that dance to the music, and whose colors can be customized.
+       * Spectrogram (2D, responds to the entire audible spectrum)
+       * Supernova (2D, responds to the beat) 
+       * Disco ball (3D, responds to the beat)
 ## UI
    * Fully customizable font scheme (font face and size) for text and headings. Use built-in schemes or create and save your own.
    * Fully customizable color scheme. Use built-in schemes or create and save your own.
