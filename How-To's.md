@@ -19,6 +19,9 @@
   * [Saving a custom playlist to an M3U file](https://github.com/maculateConception/aural-player/wiki/Saving-a-custom-playlist-to-an-M3U-file)
   * [Searching the playlist](https://github.com/maculateConception/aural-player/wiki/Searching-the-playlist)
 
+## UI
+
+  * [Changing the color scheme](https://github.com/maculateConception/aural-player/wiki/Changing-the-color-scheme)
 
 ## Track lists
 
