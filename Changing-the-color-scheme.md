@@ -40,6 +40,8 @@ The panel offers 38 different UI elements whose colors can be customized. Some e
 
 Simply click on the color chooser for the element whose color you wish to customize. The panel will modify the app-wide color scheme as you change the colors of different elements, so you can instantly see how your chosen colors look in the UI.
 
+### Other features
+
 #### Undo/redo functionality
 
 You can roll back/forward individual changes (or all at once) to different versions of your customized scheme (history is reset when the panel is closed).
