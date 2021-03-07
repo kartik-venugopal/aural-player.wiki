@@ -21,6 +21,7 @@
 
 ## UI
 
+  * [Changing the font scheme](https://github.com/maculateConception/aural-player/wiki/Changing-the-font-scheme)
   * [Changing the color scheme](https://github.com/maculateConception/aural-player/wiki/Changing-the-color-scheme)
 
 ## Track lists
