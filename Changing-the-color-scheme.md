@@ -46,7 +46,7 @@ You can roll back/forward individual changes (or all at once) to different versi
 
 #### Color clipboard
 
-![Color schemes editor panel copy/paste screenshot](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Screenshots/ColorSchemeEditorCopyPaste.png)
+![Color schemes editor panel copy/paste screenshot](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ColorSchemeEditorCopyPaste.png)
 
 You can copy a color you used for one UI element, and paste it onto another color picker for a different UI element, reducing tedious work.
 
