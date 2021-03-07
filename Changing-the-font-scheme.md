@@ -52,6 +52,8 @@ Simply click the stepper controls to adjust font sizes.
 
 Finally, you must click the editor panel's ***Apply*** button before any font scheme changes will take effect.
 
+### Other features
+
 #### Playlist vertical text alignment
 
 You can also specify Y offsets in order to perfectly center playlist row text vertically. Since each font has different character dimensions, this is often necessary to achieve perfect vertical centering in playlist rows.
