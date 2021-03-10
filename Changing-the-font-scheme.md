@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;UI&nbsp;&nbsp;&gt;&nbsp;&nbsp;Changing the font scheme**
+
 ## Description
 
 Aural Player allows extensive customization of its fonts and comes with a few built-in font schemes you can choose from. A font scheme consists of 2 fonts - a text font and a headings font, along with point sizes that can be specified for the various textual elements acoss the UI. You can save your hand-tailored font schemes for future use.
