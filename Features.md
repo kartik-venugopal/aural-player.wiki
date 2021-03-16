@@ -13,18 +13,12 @@
 ## Supported file types
 
 ### Audio formats
-  * Supported natively - MP3, AAC, ALAC, FLAC<sup>1</sup>, AIFF/AIFC, AC3, WAV, and other Core Audio formats. See [entire list](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html).
-  * Supported via transcoding<sup>2</sup> - Vorbis, Opus, Monkey's Audio (APE), True Audio (TTA), DSD Streaming File (DSF), Tom's lossless Audio Kompressor (TAK)<sup>3</sup>, Real Audio<sup>4</sup>, Windows Media Audio (WMA)<sup>5</sup>, WavPack (WV), Musepack (MPC), and Digital Theater Systems (DTS)
-
-<sup>1</sup> <sub>FLAC is natively supported on macOS High Sierra and later versions, and is supported via transcoding on macOS Sierra and older versions.</sub>
+  * Supported natively - MP3, AAC, ALAC, AIFF/AIFC, AC3, WAV, and other Core Audio formats. See [entire list](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html).
+  * Supported via ffmpeg<sup>1</sup> - FLAC, Vorbis, Opus, Monkey's Audio (APE), True Audio (TTA), DSD Streaming File (DSF), Tom's lossless Audio Kompressor (TAK)<sup>2</sup>, Real Audio, Windows Media Audio (WMA), WavPack (WV), and Musepack (MPC).
    
-<sup>2</sup> <sub>Aural Player will detect and automatically transcode (i.e. convert) the file to a quality-equivalent format (e.g. WMA -> AAC), prior to playback, leaving the original file unmodified. Metadata, including cover art, will be read and displayed, if available. This whole process is seamless and effortless to the user.</sub>
+<sup>1</sup> <sub>Aural Player uses ffmpeg to decode audio and read metadata from tracks of non-native formats. The user experience in terms of playback and metadata is identical to that for natively supported tracks.</sub>
 
-<sup>3</sup> <sub>Not all codec variants of TAK are supported (limited by FFmpeg's TAK support)</sub>
-
-<sup>4</sup> <sub>Supported codecs are: RealAudio 1.0 (14.4K), RealAudio 2.0 (28.8K), RealAudio Lossless, RealAudio SIPR / ACELP.NET, and RealAudio G2 (Cook / Cooker / Gecko).</sub>
-
-<sup>5</sup> <sub>Supported codecs are: WMA v1, WMA v2, WMA Lossless, WMA Pro, and WMA Voice.</sub>
+<sup>2</sup> <sub>Not all codec variants of TAK are supported (limited by FFmpeg's TAK support).</sub>
 
 ### Container formats
 M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF), Real Media (RM)
@@ -33,7 +27,7 @@ M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF), Real Media (RM)
 
 Your audio files must have one of the following file extensions (case does not matter). Otherwise, they will be rejected by the app.
 
-aac, adts, ac3, aif, aiff, aifc, caf, mp1, mp2, mp3, m4a, m4b, m4r, snd, au, sd2, wav, flac, mka, ogg, rm, oga, opus, wma, dsf, dsd, dff, mpc, ape, wv, dts, tta, tak, ra
+aac, adts, ac3, aif, aiff, aifc, caf, mp1, mp2, mp3, m4a, m4b, m4r, snd, au, sd2, wav, flac, mka, ogg, oga, opus, wma, dsf, dsd, dff, mpc, ape, wv, tta, tak, ra
 
 ### Playlist files
 M3U / M3U8
