@@ -21,7 +21,7 @@
 <sup>2</sup> <sub>Not all codec variants of TAK are supported (limited by FFmpeg's TAK support).</sub>
 
 ### Container formats
-M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF), Real Media (RM)
+M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF)
 
 #### NOTE (File extensions)
 
