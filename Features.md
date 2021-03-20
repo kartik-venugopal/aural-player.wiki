@@ -27,7 +27,7 @@ M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF)
 
 Your audio files must have one of the following file extensions (case does not matter). Otherwise, they will be rejected by the app.
 
-aac, adts, ac3, aif, aiff, aifc, caf, mp1, mp2, mp3, m4a, m4b, m4r, snd, au, sd2, wav, flac, mka, ogg, oga, opus, wma, dsf, dsd, dff, mpc, ape, wv, tta, tak, ra
+aac, adts, aif, aiff, aifc, caf, mp1, mp2, mp3, m4a, m4b, m4r, snd, au, sd2, wav, ac3, flac, ogg, oga, opus, wma, dsf, dsd, dff, mpc, ape, wv, mka, amr, aa3, tta, tak, ra
 
 ### Playlist files
 M3U / M3U8
