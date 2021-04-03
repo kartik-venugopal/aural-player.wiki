@@ -94,6 +94,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
   * Disco ball (3D, responds to the beat)
 
 ## UI
+   * Winamp-like modular interface. Re-arrange app windows (or modules) per your needs or preference.
    * Fully customizable font scheme (font face and size) for text and headings. Use built-in schemes or create and save your own.
    * Fully customizable color scheme. Use built-in schemes or create and save your own.
    * Several built-in window layouts. Save your customized layouts for reuse.
