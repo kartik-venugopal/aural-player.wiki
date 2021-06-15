@@ -14,7 +14,7 @@
 
 ### Audio formats
   * Supported natively - MP3, AAC, ALAC, AIFF/AIFC, AC3, WAV, and other Core Audio formats. See [entire list](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html).
-  * Supported via ffmpeg<sup>1</sup> - FLAC, Vorbis, Opus, Monkey's Audio (APE), True Audio (TTA), Direct Stream Digital (DSD), Tom's lossless Audio Kompressor (TAK)<sup>2</sup>, Real Audio, Windows Media Audio (WMA), WavPack (WV), and Musepack (MPC).
+  * Supported via ffmpeg<sup>1</sup> - FLAC, Vorbis, Opus, Monkey's Audio (APE), True Audio (TTA), Direct Stream Digital (DSD), Tom's lossless Audio Kompressor (TAK)<sup>2</sup>, Real Audio, Windows Media Audio (WMA), WavPack (WV), Musepack (MPC), and Adaptive Multi-Rate (AMR).
    
 <sup>1</sup> <sub>Aural Player uses ffmpeg to decode audio and read metadata from tracks of non-native formats. The user experience in terms of playback and metadata is identical to that for natively supported tracks.</sub>
 
