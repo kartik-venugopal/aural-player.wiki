@@ -16,4 +16,6 @@ For each of these, you can configure the time interval by which the player will 
 
 **2.** Switch to the *Playback* tab.
 
-**3.** Adjust the controls for the "Seek length (primary)" and "Seek length (secondary)" fields, to set seek time intervals. As an example, the primary seek length could be 5 seconds, while the secondary seek length could be 30 seconds.
+**3.** Adjust the controls for the "Seek length (primary)" and "Seek length (secondary)" fields, to set seek time intervals. 
+
+**Example:** Primary seek length = 5 seconds, Secondary seek length = 30 seconds.
