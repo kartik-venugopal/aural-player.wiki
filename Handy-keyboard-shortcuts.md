@@ -52,8 +52,8 @@ fn : Function<br>
 | Decrease equalizer mids | ⇧⌥2 |
 | Increase equalizer treble | ⇧3 |
 | Decrease equalizer treble | ⇧⌥3 |
-| Increase playback rate | ⇧> |
-| Decrease playback rate | ⇧< |
+| Increase playback rate | > (or ⇧.) |
+| Decrease playback rate | < (or ⇧,) |
 | Increase pitch | + |
 | Decrease pitch | - |
 | Enable / disable all effects (master switch) | ⌘E |
