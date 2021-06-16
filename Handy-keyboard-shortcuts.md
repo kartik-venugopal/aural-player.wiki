@@ -16,8 +16,10 @@ fn = Function<br>
 ------------------|-------------------|
 | Next track | ⌘→ |
 | Previous track | ⌘← |
+| Replay track (from beginning) | ⌘R |
 | Seek forward | → |
 | Seek backward | ← |
+| Jump to time (dialog) | ⌘J |
 
 ### Playlist shortcuts
 
