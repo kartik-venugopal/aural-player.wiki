@@ -2,7 +2,10 @@
 
 ## Description
 
-There are 2 sets of seek functions: primary and secondary, that are accessible through the *Playback* menu (and associated keyboard shortcuts).
+There are 2 sets of seek functions: primary and secondary, that are accessible through the *Playback* menu and associated keyboard shortcuts:
+
+Primary seeking:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;← / →<br>
+Secondary seeking:&nbsp;&nbsp;&nbsp;&nbsp;⌥← / ⌥→
 
 For each of these, you can configure the time interval by which the player will seek forward / backward within the current track. By configuring both of these values, you can combine fine-grained (precise) seeking with more coarse-grained seeking for larger jumps within a track. This could be useful when listening to long tracks (eg. audiobooks).
 
