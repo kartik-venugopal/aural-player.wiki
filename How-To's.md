@@ -4,6 +4,7 @@
 
 ## Playback
 
+  * [Configuring custom seek time intervals](https://github.com/maculateConception/aural-player/wiki/Configuring-custom-seek-time-intervals)
   * [Playing or repeating a single track group](https://github.com/maculateConception/aural-player/wiki/Playing-or-repeating-a-single-track-group)
   * [Bookmarking a track position](https://github.com/maculateConception/aural-player/wiki/Bookmarking-a-track-position)
   * [Looping a track segment](https://github.com/maculateConception/aural-player/wiki/Looping-a-track-segment)
