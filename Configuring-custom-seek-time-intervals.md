@@ -14,6 +14,6 @@ For each of these, you can configure the time interval by which the player will 
 
 **1.** Open the Preferences dialog from the menu **Aural > Preferences** or using its associated keyboard shortcut **⌘,**
 
-**2.** Open the *Playback* tab.
+**2.** Switch to the *Playback* tab.
 
 **3.** Adjust the controls for the "Seek length (primary)" and "Seek length (secondary)" fields, to set seek time intervals.
