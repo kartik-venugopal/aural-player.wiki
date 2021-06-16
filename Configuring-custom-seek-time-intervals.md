@@ -9,6 +9,8 @@ Secondary seeking:&nbsp;&nbsp;&nbsp;&nbsp;⌥← / ⌥→
 
 For each of these, you can configure the time interval by which the player will seek forward / backward within the current track. By configuring both of these values, you can combine fine-grained (precise) seeking with more coarse-grained seeking for larger jumps within a track. This could be useful when listening to long tracks (eg. audiobooks).
 
+**Example:** Primary seek length = 5 seconds, Secondary seek length = 30 seconds.
+
 ## Demo
 
 ![Configuring seek intervals](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SeekIntervals.png)
@@ -20,5 +22,3 @@ For each of these, you can configure the time interval by which the player will 
 **2.** Switch to the *Playback* tab.
 
 **3.** Adjust the controls for the "Seek length (primary)" and "Seek length (secondary)" fields, to set seek time intervals. 
-
-**Example:** Primary seek length = 5 seconds, Secondary seek length = 30 seconds.
