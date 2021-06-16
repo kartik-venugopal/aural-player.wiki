@@ -1,4 +1,4 @@
-**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playback&nbsp;&nbsp;&gt;&nbsp;&nbsp;Configuring custom seek intervals for fine-grained / coarse-grained seeking**
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playback&nbsp;&nbsp;&gt;&nbsp;&nbsp;Configuring custom seek intervals**
 
 ## Description
 
