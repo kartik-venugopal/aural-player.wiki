@@ -8,10 +8,47 @@ This page lists some of the most useful keyboard shortcuts you might need when u
 ⌥  = Option (Alt)<br>
 ⇧  = Shift<br>
 fn = Function<br>
+⌫ = Delete
 
 ### Playback shortcuts
 
 | Function        | Keyboard shortcut |
 ------------------|-------------------|
+| Next track | ⌘→ |
+| Previous track | ⌘← |
+| Seek forward | → |
+| Seek backward | ← |
+
+### Playlist shortcuts
+
+| Function        | Keyboard shortcut |
+------------------|-------------------|
+| Scroll to top | ⌥↑ |
+| Scroll to bottom | ⌥↓ |
+| Page up | fn↑ |
+| Page down | fn↓ |
+| Search | ⌘F |
+| Move selected track(s) up | ⇧↑ |
+| Move selected track(s) down | ⇧↓ |
+| Add files (open dialog) | ⌘O |
+| Remove selected track(s) | ⌫ |
+| Expand selected group(s) | / |
+| Collapse selected item(s) | . |
+
+### Sound / effects shortcuts
+
+| Function        | Keyboard shortcut |
+------------------|-------------------|
 | Increase volume | ⌘↑ |
 | Decrease volume | ⌘↓ |
+| Increase equalizer bass | ⇧1 |
+| Decrease equalizer bass | ⇧⌥1 |
+| Increase equalizer mids | ⇧2 |
+| Decrease equalizer mids | ⇧⌥2 |
+| Increase equalizer treble | ⇧3 |
+| Decrease equalizer treble | ⇧⌥3 |
+| Increase playback rate | ⇧> |
+| Decrease playback rate | ⇧< |
+| Increase pitch | + |
+| Decrease pitch | - |
+| Enable / disable all effects (master switch) | ⌘E |
