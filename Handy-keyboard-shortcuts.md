@@ -41,6 +41,7 @@ fn = Function<br>
 
 | Function        | Keyboard shortcut |
 ------------------|-------------------|
+| Mute / unmute | ⌘M |
 | Increase volume | ⌘↑ |
 | Decrease volume | ⌘↓ |
 | Increase equalizer bass | ⇧1 |
@@ -54,3 +55,10 @@ fn = Function<br>
 | Increase pitch | + |
 | Decrease pitch | - |
 | Enable / disable all effects (master switch) | ⌘E |
+
+### Window layout shortcuts
+
+| Function        | Keyboard shortcut |
+------------------|-------------------|
+| Show / hide playlist window | ⌘1 |
+| Show / hide effects window | ⌘2 |
