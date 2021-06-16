@@ -4,16 +4,18 @@ This page lists some of the most useful keyboard shortcuts you might need when u
 
 ### Symbols
 
-⌘  = Command<br>
-⌥  = Option (Alt)<br>
-⇧  = Shift<br>
-fn = Function<br>
-⌫ = Delete
+⌘  : Command<br>
+⌥  : Option (Alt)<br>
+⇧  : Shift<br>
+fn : Function<br>
+⌫  : Delete<br>
+␣  : Space
 
 ### Playback shortcuts
 
 | Function        | Keyboard shortcut |
 ------------------|-------------------|
+| Play / pause | ␣ |
 | Next track | ⌘→ |
 | Previous track | ⌘← |
 | Replay track (from beginning) | ⌘R |
