@@ -13,6 +13,23 @@
 ## Supported file types
 
 ### Audio formats
+
+| Format        | Support | File extensions | Container formats | Supported codec variants | Notes |
+|------------------|-------------------|------------------|-------------------|------------------|-------------------|
+| MP3           | native  | .mp3       | | | |
+| AAC           | native  | .aac, .m4a, .m4b, .m4r       | M4A, CAF | | |
+| ALAC           | native  | .alac, .m4a, .m4b, .m4r       | M4A, CAF | | |
+| AIFF/AIFC           | native  | .aif, .aiff, .aifc       | CAF | | |
+| AC3           | native  | .ac3       | | | |
+| WAV           | native  | .wav       | | | |
+| AMR           | native  | .amr       | | | |
+| FLAC           | ffmpeg  | .flac       | | | |
+| Monkey's Audio (APE)           | ffmpeg  | .ape       | | | |
+| Vorbis           | ffmpeg  | .ogg, .oga       | OGG | | |
+| Opus           | ffmpeg  | .opus, .ogg, .oga       | OGG | | |
+| Musepack           | ffmpeg  | .mpc       | | SV7, SV8 | |
+
+
   * Supported natively - MP3, AAC, ALAC, AIFF/AIFC, AC3, WAV, and other Core Audio formats. See [entire list](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html).
   * Supported via ffmpeg<sup>1</sup> - FLAC, Vorbis, Opus, Monkey's Audio (APE), True Audio (TTA), Direct Stream Digital (DSD), Tom's lossless Audio Kompressor (TAK)<sup>2</sup>, Real Audio, Windows Media Audio (WMA), WavPack (WV), and Musepack (MPC).
    
