@@ -27,12 +27,12 @@
 | Monkey's Audio | ffmpeg  | .ape       | | | |
 | Vorbis         | ffmpeg  | .ogg, .oga       | OGG | | |
 | Opus           | ffmpeg  | .opus, .ogg, .oga       | OGG | | |
-| Musepack       | ffmpeg  | .mpc       | | SV7, SV8 | |
+| Musepack       | ffmpeg  | .mpc       | | SV7<br>SV8 | |
 | WavPack        | ffmpeg  | .wv       | | | |
 | True Audio     | ffmpeg  | .tta       | | | |
 | Direct Stream Digital (DSD)     | ffmpeg  | .dsf, .dsd, .dff       | | | |
-| Real Audio     | ffmpeg  | .ra, .rm       | RM | RealAudio 1 (14.4), RealAudio 2 (28.8), RealAudio 4/5 (Sipro ACELP-NET), RealAudio 6 (Cook / G2), RealAudio 10 (RALF Lossless) | |
-| Windows Media Audio (WMA)     | ffmpeg  | .wma       | | WMA V1, WMA V2, WMA Lossless, WMA Pro, WMA Voice | |
+| Real Audio     | ffmpeg  | .ra, .rm       | RM | RealAudio 1 (14.4)<br>RealAudio 2 (28.8)<br>RealAudio 4/5 (Sipro ACELP-NET)<br>RealAudio 6 (Cook / G2)<br>RealAudio 10 (RALF Lossless) | |
+| Windows Media Audio (WMA)     | ffmpeg  | .wma       | | WMA V1<br>WMA V2<br>WMA Lossless<br>WMA Pro<br>WMA Voice | |
 | Tom's lossless Audio Kompressor (TAK)     | ffmpeg  | .tak       | | | |
 
   * Supported natively - MP3, AAC, ALAC, AIFF/AIFC, AC3, WAV, and other Core Audio formats. See [entire list](https://developer.apple.com/library/archive/documentation/MusicAudio/Conceptual/CoreAudioOverview/SupportedAudioFormatsMacOSX/SupportedAudioFormatsMacOSX.html).
