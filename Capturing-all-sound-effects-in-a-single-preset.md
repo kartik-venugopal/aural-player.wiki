@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Effects&nbsp;&nbsp;&gt;&nbsp;&nbsp;Capturing all sound effects in a single preset**
+
 ## Description
 
 You can capture all sound effects, i.e. all settings from all 6 effects units, in a single preset. You can then later apply the saved preset from the Master unit's saved presets menu.
