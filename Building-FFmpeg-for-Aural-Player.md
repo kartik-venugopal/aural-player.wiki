@@ -9,6 +9,8 @@ Specifically, the following 4 libraries are used:
 * **libavutil** - A support library with utilities.
 * **libswresample** - To convert audio samples into the required canonical sample format required by CoreAudio for playback.
 
+![FFmpeg flow image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/FFmpeg-flow.png)
+
 ### Audio only, decoding only
 
 Note that, since Aural Player does not deal with video, no video codecs are required. Also, since it does not perform any encoding or transcoding, no encoders are required. So, the FFmpeg build required for Aural Player consists of a small subset of specific FFmpeg components:
