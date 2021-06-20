@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Track lists&nbsp;&nbsp;&gt;&nbsp;&nbsp;Adding tracks to the Favorites list**
+
 ## Description
 
 Aural Player maintains a list of any tracks you mark as favorites. You can then easily play them from the maintained list (i.e. the **Favorites** menu).
