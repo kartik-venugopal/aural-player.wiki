@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[User reference](https://github.com/maculateConception/aural-player/wiki/User-reference)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Handy keyboard shortcuts**
+
 ## Description
 
 This page lists some of the most useful keyboard shortcuts you might need when using Aural Player.
