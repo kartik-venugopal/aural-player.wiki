@@ -19,7 +19,7 @@ Note that, since Aural Player does not deal with video, no video codecs are requ
 * Decoders for the supported non-native audio formats
 * Parsers for supported non-native audio formats or image formats (to be able to parse cover art)
 
-### Build script, source code, and instructions
+### Building FFmpeg for Aural Player
 
 The build script, source code, and detailed instructions are available in [**/Resources/ffmpeg**](https://github.com/maculateConception/aural-player/tree/master/Resources/ffmpeg). Please read the instructions in README.txt to learn about the required pre-requisites for a successful FFmpeg build.
 
@@ -39,7 +39,7 @@ If you'd like to modify the build, please modify the arguments passed to FFmpeg'
     ...
 ```
 
-### Dynamic libraries
+### Dynamic libraries (.dylib)
 
 The FFmpeg libraries are built as dynamic (shared) libraries having the extension .dylib. The Aural Player project refers to them under the [**Frameworks**](https://github.com/maculateConception/aural-player/tree/master/Frameworks) source group and embeds them in the **Frameworks** sub-directory when it builds an app bundle.
 
