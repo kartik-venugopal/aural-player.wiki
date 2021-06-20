@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;How To's**
+
   * [Enabling media keys support](https://github.com/maculateConception/aural-player/wiki/Enabling-media-keys-support)
   * [Changing the audio output device](https://github.com/maculateConception/aural-player/wiki/Changing-the-audio-output-device)
   * [Viewing detailed track info](https://github.com/maculateConception/aural-player/wiki/Viewing-detailed-track-info)
