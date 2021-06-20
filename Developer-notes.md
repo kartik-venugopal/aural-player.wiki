@@ -31,6 +31,6 @@ The Delegate layer consists of several classes simply named XXXDelegate, impleme
 The core back end components are:
 
 * Audio Graph (wrapper around AVAudioEngine) - responsible for audio playback and sound manipulation (effects).
-* Player / Scheduler / Sequencer - responsible for track scheduling and sequencing, and initiation and manipulation of track playback (eg. seeking / segment looping).
+* Player / Scheduler - responsible for track scheduling and initiation / manipulation of track playback (eg. seeking / segment looping).
 * Playlist - a data structure for maintaining the state of, and performing all functions pertaining to, the app's playlist.
 
