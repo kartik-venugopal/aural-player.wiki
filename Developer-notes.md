@@ -4,7 +4,7 @@ This page lists a few design / implementation notes and pointers into the source
 
 ## Architecture
 
-Aural Player loosely implements the MVVM design pattern, although it can more accurately be described as implementing an n-tier architecture, consisting of 3 distinct tiers each responsible its own set of responsibilities.
+Aural Player loosely implements the MVVM design pattern, although it can more accurately be described as implementing an n-tier architecture, consisting of 3 distinct tiers each with its own set of responsibilities.
 
 ### UI layer
 
