@@ -34,7 +34,7 @@ The core back end components are:
 
 ### Example workflow ("Play next track")
 
-When a user presses the "Next track" button in the Player UI, code is executed as described by the workflow illustrated below:
+When a user presses the "Next track" button in the Player UI, control flows as described by the workflow illustrated below:
 
 ![App layers workflow example diagram](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/AppLayers-Example.png)
 
