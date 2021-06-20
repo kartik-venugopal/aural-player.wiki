@@ -31,11 +31,11 @@ func handler(_ payload: MyNotificationPayload) {
 }
 ```
 
-#### Subscribe workflow
+### Subscribe workflow
 
 ![Messaging subscribe workflow image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/Messaging-subscribe.png)
 
-#### Publish workflow
+### Publish workflow
 
 ![Messaging publish workflow image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/Messaging-publish.png)
 
