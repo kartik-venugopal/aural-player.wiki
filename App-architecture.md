@@ -38,6 +38,8 @@ When a user presses the "Next track" button in the Player UI, code is executed a
 
 ![App layers workflow example diagram](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/AppLayers-Example.png)
 
-1. **PlayerViewController** (in the **UI** layer) responds to the user action of clicking the "Next track" button, by delegating the request to the Delegate layer below.
+1. **PlaybackViewController** (in the **UI** layer) responds to the user action of clicking the "Next track" button, by delegating the request to the Delegate layer below.
+
 2. **PlaybackDelegate** (in the **Delegate** layer) first determines which track needs to play, so it commands **SequencerDelegate** to select the next track in the current playback sequence. **SequencerDelegate**, which manages the playback sequence, selects the next track in the sequence and returns its value (the track "track3.ogg" to **PlaybackDelegate**. **PlaybackDelegate** then delegates the playback request to the Back End layer below, passing the selected track as an argument.
+
 3. **Player** (in the **Back End** layer) delegates the playback request to **Scheduler** which schedules the track for playback on **AuralPlayerNode** (part of the Audio Graph), and initiates playback on the node. This completes processing of the user request.
