@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Track lists&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playing a recently played track**
+
 ## Description
 
 Aural Player maintains a history of which tracks were recently added and/or played. You can use this history to quickly and easily recall and re-play recent tracks.
