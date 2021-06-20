@@ -1,5 +1,5 @@
 [Home](https://github.com/maculateConception/aural-player/wiki)
-* [User reference](https://github.com/maculateConception/aural-player/wiki/Reference)
+* [User reference](https://github.com/maculateConception/aural-player/wiki/User-reference)
 * [How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)
 * [Troubleshooting](https://github.com/maculateConception/aural-player/wiki/Troubleshooting)
 * [Developer reference](https://github.com/maculateConception/aural-player/wiki/Developer-reference)
