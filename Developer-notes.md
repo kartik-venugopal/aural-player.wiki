@@ -11,14 +11,26 @@ Aural Player loosely implements the MVVM design pattern, although it can more ac
 The UI layer consists of:
 
 * The physical views (expressed as XIB files)
-* View controllers, window controllers, and menu controllers
+* View controllers, view delegates / data sources, window controllers, and menu controllers
 * Custom view classes
 
 The UI layer receives user commands such as playing a certain track or decreasing the player volume, and passes them on to the Delegate layer, described next.
 
 ### Delegate layer
 
-The Delegate layer is the middleman between the UI and the back end. It is the "brains" of the application, responsible for such duties as: 
+The Delegate layer is the middleman between the UI and the back end. It is the "brains" or logic tier of the application, responsible for such duties as: 
 
 * Translating high-level user commands to low-level back end commands (eg. "Next chapter" to "Seek to position 2:34:55")
 * Conversion of user-friendly data values to formats required by the back end (eg. converts "25% Left" to a stereo pan value of "-0.25")
+* Initializing back end components upon app startup, based on user preferences and persisted app state (eg. populating the playlist with the same tracks from the previous app launch)
+
+The Delegate layer consists of several classes simply named XXXDelegate, implementing protocols named XXXDelegateProtocol.
+
+### Back End
+
+The core back end components are:
+
+* Audio Graph (wrapper around AVAudioEngine) - responsible for audio playback and sound manipulation (effects).
+* Player / Scheduler / Sequencer - responsible for track scheduling and sequencing, and initiation and manipulation of track playback (eg. seeking / segment looping).
+* Playlist - a data structure for maintaining the state of, and performing all functions pertaining to, the app's playlist.
+
