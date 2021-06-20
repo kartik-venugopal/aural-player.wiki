@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Playlist&nbsp;&nbsp;&gt;&nbsp;&nbsp;Searching the playlist**
+
 ## Description
 
 You can search the playlist for a track(s) matching the following criteria: 
