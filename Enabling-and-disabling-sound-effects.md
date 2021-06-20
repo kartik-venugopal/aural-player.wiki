@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[How To's](https://github.com/maculateConception/aural-player/wiki/How-To's)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Effects&nbsp;&nbsp;&gt;&nbsp;&nbsp;Enabling and disabling sound effects**
+
 ## Description
 
 You can enable / disable sound effects by toggling switches on the different _effects units_ in the Effects window.
