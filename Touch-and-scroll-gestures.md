@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[User reference](https://github.com/maculateConception/aural-player/wiki/Touch-and-scroll-gestures)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Touch and scroll gestures**
+
 ## Description
 
 Aural Player recognizes various touch / scroll gestures that can be performed using a trackpad (eg. on a Macbook), a Magic Mouse, or a regular mouse with a scrollwheel and/or function buttons.
