@@ -21,13 +21,9 @@ Note that, since Aural Player does not deal with video, no video codecs are requ
 
 ### Build script, source code, and instructions
 
-Build script: [**build-ffmpeg.sh**](https://github.com/maculateConception/aural-player/blob/master/Resources/ffmpeg/build-ffmpeg.sh)<br>
-Source code: [**ffmpeg-4.4.tar.bz2**](https://github.com/maculateConception/aural-player/blob/master/Resources/ffmpeg/ffmpeg-4.4.tar.bz2)<br>
-Instructions: [**README.txt**](https://github.com/maculateConception/aural-player/blob/master/Resources/ffmpeg/README.txt)
-
 The build script, source code, and detailed instructions are available in [**/Resources/ffmpeg**](https://github.com/maculateConception/aural-player/tree/master/Resources/ffmpeg). Please read the instructions in README.txt to learn about the required pre-requisites for a successful FFmpeg build.
 
-The script will build one set of the 4 libraries for the x86_64 (Intel) architecture, then build another set of libraries for the arm64 (M1) architecture, and finally combine the two sets of libraries into "fat" or universal binaries that are executable on both architectures.
+The script (named "build-ffmpeg.sh") will build one set of the 4 libraries for the x86_64 (Intel) architecture, then build another set of libraries for the arm64 (M1) architecture, and finally combine the two sets of libraries into "fat" or universal binaries that are executable on both architectures.
 
 ### Modifying the build
 
@@ -46,3 +42,5 @@ If you'd like to modify the build, please modify the arguments passed to FFmpeg'
 ### Dynamic libraries
 
 The FFmpeg libraries are built as dynamic (shared) libraries having the extension .dylib. The Aural Player project refers to them under the [**Frameworks**](https://github.com/maculateConception/aural-player/tree/master/Frameworks) source group and embeds them in the **Frameworks** sub-directory when it builds an app bundle.
+
+So, once you have built the libraries, copy the .dylib library files into the **Frameworks** source group of the Xcode project to build Aural Player with the newly built libraries.
