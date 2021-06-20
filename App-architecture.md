@@ -1,9 +1,5 @@
 ## Overview
 
-This page lists a few design / implementation notes and pointers into the source code and project structure of Aural Player. Developers interested in developing Aural Player can use this information as a starting point.
-
-## Architecture
-
 Aural Player loosely implements the MVVM architectural pattern, although it can more accurately be described as implementing an n-tier architecture, consisting of 3 distinct tiers each with its own set of responsibilities.
 
 ![App layers image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/AppLayers.png)
