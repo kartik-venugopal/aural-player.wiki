@@ -4,7 +4,7 @@ This page lists a few design / implementation notes and pointers into the source
 
 ## Architecture
 
-Aural Player loosely implements the MVVM design pattern, although it can more accurately be described as implementing an n-tier architecture, consisting of 3 distinct tiers each with its own set of responsibilities.
+Aural Player loosely implements the MVVM architectural pattern, although it can more accurately be described as implementing an n-tier architecture, consisting of 3 distinct tiers each with its own set of responsibilities.
 
 ![App layers image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/AppLayers.png)
 
@@ -36,3 +36,17 @@ The core back end components are:
 * Player / Scheduler - responsible for track scheduling and initiation / manipulation of track playback (eg. seeking / segment looping).
 * Playlist - a data structure for maintaining the state of, and performing all functions pertaining to, the app's playlist.
 
+## Messaging
+
+The app uses a publish-subscribe messaging paradigm for app components and/or layers to communicate with each other in a loosely coupled manner.
+
+### Messenger class
+
+All the app's messaging centers around the **Messenger** class. **Messenger** is a thin wrapper around **NotificationCenter**, providing publish-subscribe type functions and reducing boilerplate code to extract payload objects from **Notification** objects.
+
+### Notifications and commands
+
+There are 2 types of notifications:
+
+* Notifications, which express "something has happened", eg - TrackTransitionNotification (indicates that the currently playing track has changed).
+* Commands, which express "do something", eg - TrackPlaybackCommandNotification (a command to begin track playback).
