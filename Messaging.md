@@ -6,6 +6,7 @@ The app uses a publish-subscribe messaging paradigm for app components and/or la
 
 All the app's messaging centers around the **Messenger** class. **Messenger** is a thin wrapper around **NotificationCenter**, providing publish-subscribe type functions and reducing the need for boilerplate code to extract payload objects from **Notification** objects.
 
+
 The advantage of using Messenger is clearly evident in the example code snippets shown below.
 
 #### Notification handling using NotificationCenter
@@ -30,14 +31,6 @@ func handler(_ payload: MyNotificationPayload) {
     // Do something with payload
 }
 ```
-
-### Subscribe workflow
-
-![Messaging subscribe workflow image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/Messaging-subscribe.png)
-
-### Publish workflow
-
-![Messaging publish workflow image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/Messaging-publish.png)
 
 ### Notifications and commands
 
