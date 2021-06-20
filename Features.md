@@ -1,4 +1,5 @@
-# Features
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[User reference](https://github.com/maculateConception/aural-player/wiki/User-reference)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Features**
+
   * [Supported file types](#supported-file-types)
   * [Playback](#playback)
   * [Effects](#effects)
