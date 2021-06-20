@@ -1,4 +1,4 @@
-**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[User reference](https://github.com/maculateConception/aural-player/wiki/Touch-and-scroll-gestures)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Touch and scroll gestures**
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[User reference](https://github.com/maculateConception/aural-player/wiki/User-reference)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Touch and scroll gestures**
 
 ## Description
 
