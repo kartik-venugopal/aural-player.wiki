@@ -45,4 +45,4 @@ If you'd like to modify the build, please modify the arguments passed to FFmpeg'
 
 ### Dynamic libraries
 
-The FFmpeg libraries are built as dynamic (shared) libraries having the extension .dylib. The Aural Player project refers to them under the **Frameworks**(https://github.com/maculateConception/aural-player/tree/master/Frameworks) source group and embeds them in the **Frameworks** sub-directory when it builds an app bundle.
+The FFmpeg libraries are built as dynamic (shared) libraries having the extension .dylib. The Aural Player project refers to them under the [**Frameworks**](https://github.com/maculateConception/aural-player/tree/master/Frameworks) source group and embeds them in the **Frameworks** sub-directory when it builds an app bundle.
