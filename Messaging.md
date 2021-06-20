@@ -18,5 +18,5 @@ All the app's messaging centers around the **Messenger** class. **Messenger** is
 
 There are 2 types of notifications:
 
-* Notifications, which express "something has happened", eg - TrackTransitionNotification (indicates that the currently playing track has changed).
-* Commands, which express "do something", eg - TrackPlaybackCommandNotification (a command to begin track playback).
+* **Notifications**, which express "something has happened", eg - TrackTransitionNotification (indicates that the currently playing track has changed).
+* **Commands**, which express "do something", eg - TrackPlaybackCommandNotification (a command to begin track playback).
