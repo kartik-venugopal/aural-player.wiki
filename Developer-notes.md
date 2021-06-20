@@ -6,6 +6,8 @@ This page lists a few design / implementation notes and pointers into the source
 
 Aural Player loosely implements the MVVM design pattern, although it can more accurately be described as implementing an n-tier architecture, consisting of 3 distinct tiers each with its own set of responsibilities.
 
+![App layers image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/AppLayers.png)
+
 ### UI layer
 
 The UI layer consists of:
