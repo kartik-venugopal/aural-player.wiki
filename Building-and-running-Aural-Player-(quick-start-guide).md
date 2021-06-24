@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[Developer reference](https://github.com/maculateConception/aural-player/wiki/Developer-reference)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Building and running Aural Player (quick start guide)**
+
 ## Description
 
 This page will get you started developing Aural Player on your Mac.
