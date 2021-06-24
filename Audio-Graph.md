@@ -1,0 +1,11 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[Developer reference](https://github.com/maculateConception/aural-player/wiki/Developer-reference)&nbsp;&nbsp;&gt;&nbsp;&nbsp;Messaging**
+
+## Overview
+
+The Audio Graph is one of the core components of Aural Player and is ultimately responsible for all audio output by the app. It controls player volume, stereo pan, and all sound effects, including any Audio Units (AU) plug-ins configured by the user. It also provides the infrastructure for playback, recording, and visualization.
+
+## AVAudioEngine
+
+The Audio Graph basically encapsulates an audio engine and a *graph* of nodes attached to that engine. Each node in the graph performs a distinct function, such as playback, mixing, or an effect such as the equalizer or reverb. The engine and nodes are provided by Apple's high-level **AVAudioEngine** framework.
+
+The nodes in the graph are connected so as to form a signal processing chain where audio from one node is processed by the node and then passed onto the next node, which in turn manipulates the sound, then passes it on to the next node, and so on. Each node exposes configurable properties, eg. volume, playback rate, or equalizer band gain.
