@@ -12,7 +12,7 @@ This page will get you started developing Aural Player on your Mac.
 
 ## Running the project
 
-Since the source code archive contains everything (source code / XIBs, libraries (ffmpeg), image and font assets) required to run Aural Player, and the Xcode project is properly configured and does not have any remote dependencies, this process should be very straightforward, barring any local issues with your development environment, such as Xcode bugs.
+Since the source code archive contains everything required to run Aural Player - source code, XIBs, libraries (ffmpeg), image and font assets, and there are no remote dependencies, this process should be very straightforward, barring any local issues with your development environment, such as Xcode bugs.
 
 1. **Extract** the source code from the archive you obtained.<br>
 2. **Open Aural.xcodeproj** (from the root directory) in Xcode.
