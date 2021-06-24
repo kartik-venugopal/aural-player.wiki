@@ -2,7 +2,7 @@
 
 This page lists links to a few design / implementation notes and pointers into the source code and project structure of Aural Player. Developers interested in developing Aural Player can use this information as a starting point.
 
-* [Quick start guide - Building and running Aural Player](https://github.com/maculateConception/aural-player/wiki/Quick-start-guide-Building-and-running-Aural-Player)
+* [Quick start guide - Building and running Aural Player](https://github.com/maculateConception/aural-player/wiki/Quick-start-guide:-Building-and-running-Aural-Player)
 * [App architecture](https://github.com/maculateConception/aural-player/wiki/App-architecture)
 * [Messaging](https://github.com/maculateConception/aural-player/wiki/Messaging)
 * [FFmpeg (and how to build it)](https://github.com/maculateConception/aural-player/wiki/FFmpeg)
