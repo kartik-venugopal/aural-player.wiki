@@ -8,4 +8,6 @@ The Audio Graph is one of the core components of Aural Player and is ultimately 
 
 The Audio Graph basically encapsulates an audio engine and a *graph* of nodes attached to that engine. Each node in the graph performs a distinct function, such as playback, mixing, or an effect such as the equalizer or reverb. The engine and nodes are provided by Apple's high-level **AVAudioEngine** framework.
 
-The nodes in the graph are connected so as to form a signal processing chain where audio from one node is processed by the node and then passed onto the next node, which in turn manipulates the sound, then passes it on to the next node, and so on. Each node exposes configurable properties, eg. volume, playback rate, or equalizer band gain.
+The nodes in the graph are connected so as to form a signal processing chain where audio from one node is processed by the node and then passed onto the next node, which itself processed the audio, then passes it on to the next node, and so on. So, the audio that is output by the app is a function of the audio processing performed sequentially by each node in in the chain. 
+
+Each node exposes configurable properties, eg. volume, playback rate, or equalizer band gain, that determine how the node manipulates audio. So, for instance, when the user manipulates the volume slider in the player window, it ultimately modifies the volume property of the player node in the audio graph.
