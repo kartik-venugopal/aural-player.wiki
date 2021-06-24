@@ -5,9 +5,9 @@ Aural Player makes use of the popular FFmpeg project's libraries to decode audio
 Specifically, the following 4 libraries are used:
 
 * **libavformat** - To "demux" audio files / containers and read stream information.
-* **libavcodec** - To decode audio into PCM samples usable by CoreAudio.
+* **libavcodec** - To decode audio packets into PCM samples.
 * **libavutil** - A support library with utilities.
-* **libswresample** - To convert audio samples into the required canonical sample format required by CoreAudio for playback.
+* **libswresample** - To convert PCM samples, if necessary, into the canonical sample format required by CoreAudio for playback.
 
 ![FFmpeg flow image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Diagrams/FFmpeg-flow.png)
 
