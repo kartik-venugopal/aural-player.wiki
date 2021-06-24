@@ -22,12 +22,10 @@ Note that you do ***not*** need to build FFmpeg to run Aural Player. You can sim
 
 Re-building FFmpeg is only required if you wish to add new features (such as supporting a new audio format). If you wish to do so, read [this page](https://github.com/maculateConception/aural-player/wiki/FFmpeg#building-ffmpeg-for-aural-player) for detailed instructions.
 
-## Building an app bundle and/or a DMG package from within Xcode
-
-To build an app bundle using Xcode: 
+## Building an app bundle from within Xcode
 
 1. Run the **Product > Archive** command.
-2. The Xcode Organizer should pop up once the archive operation successfully completes. If it does not open automatically, open it from the menu at **Window > Organizer**
+2. The Xcode Organizer should pop up once the archive operation successfully completes. If it does not open automatically, open it from the menu at **Window > Organizer**.
 3. In the Organizer window, select the latest archive (the topmost item) from the displayed list, then click the **"Distribute App"** button.
 4. In the dialog that pops up, select the **"Copy App"** (bottom-most) option and click **"Next"**.
 5. In the file dialog that pops up, select a destination for the app bundle export.
