@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Audio Graph is one of the core components of Aural Player and is ultimately responsible for all audio output by the app. It controls player volume, stereo pan, and all sound effects, including any Audio Units (AU) plug-ins configured by the user. It also provides the infrastructure for playback, recording, and visualization.
+The Audio Graph is one of the core components of Aural Player and is ultimately responsible for all audio output by the app. It serves as the infrastructure for playback, recording, and visualization, and also controls player volume, stereo pan, and all sound effects, including any Audio Units (AU) plug-ins configured by the user.
 
 ## AVAudioEngine
 
