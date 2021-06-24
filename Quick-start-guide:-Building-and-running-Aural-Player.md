@@ -12,10 +12,40 @@ This page will get you started developing Aural Player on your Mac.
 
 Since the source code archive contains everything (source code / XIBs, libraries (ffmpeg), image and font assets) required to run Aural Player, and the Xcode project is properly configured and does not have any remote dependencies, this process should be very straightforward, barring any local issues with your development environment, such as Xcode bugs.
 
-1 - Extract the source code from the archive you obtained.
-2 - Open **Aural.xcodeproj** in Xcode.
-3 - Build (⌘B) and run (⌘R) the project. It should compile successfully and launch the app without any issues, 
+1. **Extract** the source code from the archive you obtained.<br>
+2. **Open Aural.xcodeproj** (from the root directory) in Xcode.
+3. **Build (⌘B) and run (⌘R)** the project. It should compile successfully and launch the app without any issues.
+
+### FFmpeg
 
 Note that you do ***not*** need to build FFmpeg to run Aural Player. You can simply use the pre-built .dylib libraries from the source code archive (present under **/Frameworks**).
 
-Re-b.uilding FFmpeg is only required if you wish to add new features (such as supporting a new audio format).
+Re-building FFmpeg is only required if you wish to add new features (such as supporting a new audio format). If you wish to do so, read [this page](https://github.com/maculateConception/aural-player/wiki/FFmpeg#building-ffmpeg-for-aural-player) for detailed instructions.
+
+### Building an app bundle and/or a DMG package from the command line
+
+If you want to build an Aural Player app bundle or a (compressed) DMG image, and prefer building from the command line, there is a Shell script that you will appreciate: **/Resources/releaseAutomation/build-release.sh**.
+
+To build an app bundle using the script, run:
+
+```shell
+# Assuming you are currently at the project's root directory.
+
+cd /Resources/releaseAutomation app
+./build-release.sh app
+```
+
+This will produce a sub-directory named **"Aural Player x.y.z"** that contains the app bundle inside.
+
+To build a DMG compressed image using the script, run:
+
+```shell
+# Assuming you are currently at the project's root directory.
+
+cd /Resources/releaseAutomation
+./build-release.sh app
+```
+
+This will produce a compressed DMG image file named **"AuralPlayer-x.y.z.dmg"**
+
+... where **"x.y.z"** is the project version number.
