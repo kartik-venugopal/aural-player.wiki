@@ -14,8 +14,18 @@ I had worked as a software engineer for a few years and so I was well-versed in 
 
 But in June 2017, I was jobless and had all the time in the world to devote to this project. That's when it all began.
 
+In other words, Aural Player arose out of my own need for a simple Winamp-like audio player on macOS.
+
 ## A humble beginning
 
 This is a screenshot of Aural Player after the first couple of months of development :)
 
 ![Aural legacy image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Screenshots/Aural-legacy.png)
+
+## Learning by doing
+
+I didn't really start with the intention of learning Swift or Cocoa programming. And I didn't take any courses. At the beginning, Swift was just a means to an end, and so every time I needed to implement something I didn't know how to express in Swift, I found myself searching StackOverflow for how to get it done. It really was baptism by fire.
+
+Over time, as I read more and coded more in Swift, I couldn't help falling in love with the language. It was so much more elegant, concise, and powerful than Java. Java seemed so clunky by comparison.
+
+Today, four years later, I am in love with Swift, but am still learning new things every day. I still consider myself a novice.
