@@ -135,7 +135,11 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    	  * Two finger horizontal scroll for seeking 
    	  * Three finger horizontal swipe to change tracks
    	  * Three finger vertical swipe to scroll to top/bottom of playlist
-   * Remote Control (using MPRemoteCommandCenter) to allow playback control from macOS Control Center, Apple accessories, or 3rd party playback control apps, with configurable playback controls.
+   * Remote Control with configurable playback controls, to allow playback control from:
+      * macOS Control Center (Big Sur only)
+      * keyboard media keys
+      * any other device with media keys (eg. headphones, remotes, etc) 
+      * 3rd party playback control apps
 
    * Keyboard shortcuts and menu items for quick and convenient access to functionality. Examples:
       * < / > keys to quickly adjust playback rate (i.e. Time stretch effects unit)
