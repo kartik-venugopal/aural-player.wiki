@@ -4,7 +4,7 @@
 
 In the summer of 2017, after having had a Windows PC for many years for all my media watching / listening, I suddenly found myself with nothing more than an old Macbook Pro. 
 
-I noticed the total lack of a simple audio player on macOS that was and easy to set up and use (drag-drop-play), and I couldn't stand iTunes. After using and loving the classic Winamp player on Windows, I found myself wanting a Winamp-like player on macOS. The watered-down Winamp that did exist for macOS just didn't do it for me.
+I noticed the total lack of a simple audio player on macOS that was effortless to set up and use (drag-drop-play), and I couldn't stand iTunes.  After using and loving the classic Winamp player on Windows, I found myself wanting a Winamp-like player on macOS. The watered-down Winamp that did exist for macOS was crap, and Vox, although nice, just didn't do it for me.
 
 Then I thought, "Well, I could write my own Winamp-like player for macOS, couldn't I ?"
 
