@@ -16,5 +16,4 @@ But in June 2017, I was jobless and had all the time in the world to devote to t
 
 This is a screenshot of Aural Player after the first couple of months of development :)
 
-
-![Changing the audio output device image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/ChangingAudioDevice.png)
+![Aural legacy image](https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Screenshots/Aural-legacy.png)
