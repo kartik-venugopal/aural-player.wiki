@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;How Aural Player came to be**
+
 ## The motivation
 
 In the summer of 2017, after having had a Windows PC for many years for all my media watching / listening, I suddenly found myself with nothing more than an old Macbook Pro. 
