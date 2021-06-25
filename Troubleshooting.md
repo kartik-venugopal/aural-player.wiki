@@ -1,3 +1,5 @@
-* [Poor audio quality immediately after connecting Bluetooth headsets.]()
+Known issues:
 
-* [The text is too small on my Mac screen.]()
+* [The text is too small on my Mac screen.](https://github.com/maculateConception/aural-player/wiki/App-text-is-too-small-on-my-Mac-screen)
+
+* [Poor audio quality when using Bluetooth headsets.](https://github.com/maculateConception/aural-player/wiki/Poor-audio-quality-when-using-Bluetooth-headsets)
