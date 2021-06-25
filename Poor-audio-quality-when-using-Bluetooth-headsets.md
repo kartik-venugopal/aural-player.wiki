@@ -6,6 +6,8 @@ When you connect Bluetooth headsets that have a microphone, you will likely noti
 
 ## Solution 1 - Select built-in input device
 
+<img width="550" alt="(Switching input device demo GIF)" src="https://raw.githubusercontent.com/maculateConception/aural-player/master/Documentation/Demos/SwitchingInputDevice.gif"/><br>
+
 1. Open **System Preferences**, open the **Sound** preferences, then switch to the **Input** tab of the window.
 2. In the list of displayed input devices, you will likely see that your Bluetooth device has been selected as the input device.
 3. Click to select the **"Built-in"** input device, and wait a few seconds.
