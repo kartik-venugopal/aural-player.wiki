@@ -1,3 +1,5 @@
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[Troubleshooting](https://github.com/maculateConception/aural-player/wiki/Troubleshooting)&nbsp;&nbsp;&gt;&nbsp;&nbsp;App text is too small on my Mac screen**
+
 ## Description
 
 If Aural Player's text size is too small to be comfortably readable on your Mac screen, follow the instructions listed below to resolve the issue.
