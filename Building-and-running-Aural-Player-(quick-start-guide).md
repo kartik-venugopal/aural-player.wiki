@@ -22,7 +22,7 @@ Since the source code archive contains everything required to run Aural Player -
 
 Note that you do ***not*** need to build FFmpeg to run Aural Player. You can simply use the pre-built .dylib libraries from the source code archive (present under **/Frameworks**).
 
-Re-building FFmpeg is only required if you wish to add new features (such as supporting a new audio format). If you wish to do so, read [this page](https://github.com/maculateConception/aural-player/wiki/FFmpeg#building-ffmpeg-for-aural-player) for detailed instructions.
+Re-building FFmpeg is only required if you wish to add new features (such as supporting a new audio format) or if you want to upgrade FFmpeg to a newer version. If you wish to do so, read [this page](https://github.com/maculateConception/aural-player/wiki/FFmpeg#building-ffmpeg-for-aural-player) for detailed instructions.
 
 ## Building an app bundle from within Xcode
 
