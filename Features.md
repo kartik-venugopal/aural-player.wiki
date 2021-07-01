@@ -132,7 +132,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
 
 ## Usability
    * Media keys support with configurable key behavior
-   * Gesture recognition for essential player/playlist controls (trackpad/MagicMouse). Examples:
+   * Gesture recognition for essential player/playlist controls (trackpads / mice). Examples:
       * Two finger vertical scroll for volume control
    	  * Two finger horizontal scroll for seeking 
    	  * Three finger horizontal swipe to change tracks
