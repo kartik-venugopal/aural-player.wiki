@@ -121,12 +121,14 @@ NOTE - Only references to the local filesystem will be read. References to onlin
 
 ## UI
    * Winamp-like modular interface. Re-arrange app windows (or modules) per your needs or preference.
+   * 3 different app modes (Windowed, menu bar, and control bar) for different modes of user interaction.
    * Fully customizable font scheme (font face and size) for text and headings. Use built-in schemes or create and save your own.
    * Fully customizable color scheme. Use built-in schemes or create and save your own.
-   * Menu Bar mode to run the app in the macOS menu bar. Less resource-intensive (uses less CPU / memory) than the regular Windowed mode.
    * Several built-in window layouts. Save your customized layouts for reuse.
    * Window snapping with configurable spacing.
    * Hide individual UI components, such as album art or toolbars, per your preference, to get the UI looking more like you want it.
+   * Menu Bar mode to run the app in the macOS menu bar. Less resource-intensive (uses less CPU / memory) than the regular Windowed mode.
+   * Control bar mode to run the app as a floating widget with essential player controls.
 
 ## Usability
    * Media keys support with configurable key behavior
