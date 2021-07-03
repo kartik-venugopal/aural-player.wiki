@@ -1,4 +1,4 @@
-**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[Troubleshooting](https://github.com/maculateConception/aural-player/wiki/Troubleshooting)&nbsp;&nbsp;&gt;&nbsp;&nbsp;App crashes on startup**
+**[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[Troubleshooting](https://github.com/maculateConception/aural-player/wiki/Troubleshooting)&nbsp;&nbsp;&gt;&nbsp;&nbsp;My media keys don't work with Aural Player**
 
 ## Description
 
