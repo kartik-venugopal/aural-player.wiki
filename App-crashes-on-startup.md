@@ -10,8 +10,8 @@ Under certain rare circumstances, Aural Player may crash on startup. If it does,
 
 NOTE - If you have never run the app before, this folder will not exist. In that case, skip this step.
 
-On version 2.3.0 (or newer versions), the app state will be stored in **/Users/<YourUsername>/Music/aural**.
-On version 2.2.0 (or older versions), the app state will be stored in **/Users/<YourUsername>/Documents/aural**.
+On version 2.3.0 (or newer versions), the app state will be stored in **/Users/YourUsername/Music/aural**.
+On version 2.2.0 (or older versions), the app state will be stored in **/Users/YourUsername/Documents/aural**.
 
 3. **Check the log file** - Open the log file **aural.log** referred to in step 2 above. Look for any explanatory messages printed within it. If it doesn't make sense, please file a GitHub issue and attach the log file or share a link to it.
 
