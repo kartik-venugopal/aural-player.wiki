@@ -38,6 +38,7 @@ fn : Function<br>
 | Move selected track(s) down | ⇧↓ |
 | Add files (open dialog) | ⌘O |
 | Remove selected track(s) | ⌫ |
+| Clear the playlist | ⌘⌫ |
 | Expand selected group(s) | / |
 | Collapse selected item(s) | . |
 
