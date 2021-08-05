@@ -11,10 +11,11 @@
   * [Bookmarking a track position](https://github.com/maculateConception/aural-player/wiki/Bookmarking-a-track-position)
   * [Looping a track segment](https://github.com/maculateConception/aural-player/wiki/Looping-a-track-segment)
 
-## Effects
+## Sound / Effects
 
   * [Enabling and disabling sound effects](https://github.com/maculateConception/aural-player/wiki/Enabling-and-disabling-sound-effects)
   * [Capturing all sound effects in a single preset](https://github.com/maculateConception/aural-player/wiki/Capturing-all-sound-effects-in-a-single-preset)
+  * [Remembering sound settings for a particular track](https://github.com/maculateConception/aural-player/wiki/Remembering-sound-settings-for-a-particular-track)
 
 ## Playlist
 
