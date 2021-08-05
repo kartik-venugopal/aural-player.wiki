@@ -9,3 +9,12 @@ This can be useful if you always like to apply your fine-tuned settings for part
 Examples:
 - Heavy bass and high volume for dance tracks
 - Moderate volume and particular equalizer settings for soft music
+
+### Adaptive settings
+
+Note that the "sound profile" or settings that are remembered for a track are _**adaptive**_, which means that, if, while the track is playing, you change the settings, the profile will capture and remember those new settings. When the track stops playing, Aural will capture a snapshot of the settings so the very latest settings will be applied the next time.
+
+So, you may freely modify your sound settings as your track plays, and Aural will always remember the latest settings you applied.
+
+## Demo
+
