@@ -54,7 +54,7 @@ To build a DMG compressed image using the script, run:
 ```shell
 # Assuming you are currently at the project's root directory.
 
-cd Resources/releaseAutomation
+cd Resources/buildScripts/releaseAutomation
 ./build-release.sh
 ```
 
