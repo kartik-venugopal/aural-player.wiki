@@ -123,7 +123,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * Winamp-like modular interface. Re-arrange app windows (or modules) per your needs or preference.
    * 3 different app modes (Windowed, menu bar, and control bar) for different modes of user interaction.
    * Fully customizable font scheme (font face and size) for text and headings. Use built-in schemes or create and save your own.
-   * Fully customizable color scheme. Use built-in schemes or create and save your own.
+   * Fully customizable color scheme with gradients for some UI elements. Use built-in schemes or create and save your own.
    * Several built-in window layouts. Save your customized layouts for reuse.
    * Window snapping with configurable spacing.
    * Hide individual UI components, such as album art or toolbars, per your preference, to get the UI looking more like you want it.
