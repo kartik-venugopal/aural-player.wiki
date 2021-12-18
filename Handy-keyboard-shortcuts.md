@@ -23,6 +23,8 @@ fn : Function<br>
 | Replay track (from beginning) | ⌘R |
 | Seek forward | → |
 | Seek backward | ← |
+| Toggle repeat mode | ⌥R |
+| Toggle shuffle mode | ⌥S |
 | Jump to time (dialog) | ⌘J |
 
 ### Playlist shortcuts
