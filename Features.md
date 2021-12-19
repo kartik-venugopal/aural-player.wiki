@@ -75,7 +75,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * Reverb - space preset and amount
    * Delay - time, amount, feedback, and low pass cutoff
    * Filter (up to 31 bands: Band stop / Band pass / Low pass / High pass)
-   * Hosts Audio Units (AU) plug-ins, providing unlimited possibilities for advanced sound tweaking and monitoring / analysis
+   * Hosts Audio Unit (AU) plug-ins, providing unlimited possibilities for advanced sound tweaking and monitoring / analysis
    * Dynamic control coloring to indicate unit state
    * Option to remember sound settings ... either per track or for all tracks
    * Save effects settings as presets ... per effects unit or all effects as a whole
