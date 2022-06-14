@@ -34,7 +34,7 @@ Re-building FFmpeg is only required if you wish to add new features (such as sup
 
 ## Building an app bundle and/or a DMG package from the command line
 
-If you want to build an Aural Player app bundle or a (compressed) DMG image, and prefer building from the command line, there is a Shell script that you will appreciate: **/Resources/releaseAutomation/build-release.sh**.
+If you want to build an Aural Player app bundle or a (compressed) DMG image, and prefer building from the command line, there is a Shell script that you will appreciate: **/Resources/buildScripts/releaseAutomation/build-release.sh**.
 
 To build an app bundle using the script, run:
 
