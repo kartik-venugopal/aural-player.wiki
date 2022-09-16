@@ -66,6 +66,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
   * Option to remember last playback position ... either per track or for all tracks
   * "Jump to time" function - quickly skip to a specific track position
   * Configurable autoplay (on app startup and/or when tracks are added)
+  * Ability to resume playback of last played track
 
 ## Effects
 
