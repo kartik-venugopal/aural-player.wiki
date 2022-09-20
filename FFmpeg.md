@@ -21,7 +21,7 @@ Note that, since Aural Player does not deal with video, no video codecs are requ
 
 ### Building FFmpeg for Aural Player
 
-The build script, source code, and detailed instructions are available in [**/Resources/ffmpeg**](https://github.com/maculateConception/aural-player/tree/master/Resources/ffmpeg). Please read the instructions in README.txt to learn about the required pre-requisites for a successful FFmpeg build.
+The build script, source code, and detailed instructions are available in [**/Resources/ffmpeg**](https://github.com/maculateConception/aural-player/tree/master/Resources/ffmpeg). Please read the instructions in [README.txt](https://github.com/kartik-venugopal/aural-player/blob/main/Resources/ffmpeg/README.txt) to learn about the required pre-requisites for a successful FFmpeg build.
 
 The script (named "build-ffmpeg.sh") will build one set of the 4 libraries for the x86_64 (Intel) architecture, then build another set of libraries for the arm64 (M1) architecture, and finally combine the two sets of libraries into "fat" or universal binaries that are executable on both architectures.
 
