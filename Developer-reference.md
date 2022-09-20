@@ -6,4 +6,4 @@ This page lists links to a few design / implementation notes and pointers into t
 * [App architecture](https://github.com/maculateConception/aural-player/wiki/App-architecture)
 * [Audio Graph](https://github.com/maculateConception/aural-player/wiki/Audio-Graph)
 * [Messaging](https://github.com/maculateConception/aural-player/wiki/Messaging)
-* [FFmpeg (and how to build it)](https://github.com/maculateConception/aural-player/wiki/FFmpeg)
+* [FFmpeg (and how to build it)](https://github.com/kartik-venugopal/aural-player/wiki/FFmpeg-(and-how-to-build-it))
