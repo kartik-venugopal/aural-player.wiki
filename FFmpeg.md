@@ -25,7 +25,7 @@ The build script, source code, and detailed instructions are available in [**/Re
 
 The script (named "build-ffmpeg.sh") will build one set of the 4 libraries for the **x86_64 (Intel)** architecture, then build another set of libraries for the **arm64 (Apple Silicon)** architecture, and then combine the two sets of libraries into _"fat"_ or universal binaries that are executable on both architectures.
 
-Finally, the .dylibs, along with the corresponding public header files (.h), will be wrapped into XCFrameworks (.xcframework) that are ready to drop into the Aural Player project and use for development.
+Finally, the libraries (.dylib), along with the corresponding public header files (.h), will be wrapped into XCFrameworks (.xcframework) that are ready to drop into the Aural Player project and use for development.
 
 ### Modifying the build
 
