@@ -39,8 +39,8 @@ If you'd like to modify the build, please modify the arguments passed to FFmpeg'
     ...
 ```
 
-### Dynamic libraries (.dylib)
+### Dynamic libraries (.dylib) and XCFrameworks (.xcframework)
 
-The FFmpeg libraries are built as dynamic (shared) libraries having the extension .dylib. The Aural Player project refers to them under the [**Frameworks**](https://github.com/maculateConception/aural-player/tree/master/Frameworks) source group and embeds them in the **Frameworks** sub-directory when it builds an app bundle.
+The FFmpeg libraries are built as dynamic (shared) libraries having the extension .dylib and then wrapped into XCFrameworks (.xcframework) that also include the corresponding public headers. The Aural Player project refers to them under the [**Frameworks**](https://github.com/maculateConception/aural-player/tree/master/Frameworks) source group and embeds them in the **Frameworks** sub-directory when it builds an app bundle.
 
-So, once you have built the libraries, copy the .dylib library files into the **Frameworks** source group of the Xcode project to build Aural Player with the newly built libraries.
+So, once you have built the XCFrameworks, copy them into the **Frameworks** source group of the Xcode project to build Aural Player with the newly built libraries.
