@@ -1,6 +1,6 @@
 **[Home](https://github.com/maculateConception/aural-player/wiki)&nbsp;&nbsp;&gt;&nbsp;&nbsp;[Developer reference](https://github.com/maculateConception/aural-player/wiki/Developer-reference)&nbsp;&nbsp;&gt;&nbsp;&nbsp;FFmpeg (and how to build it)**
 
-Aural Player makes use of the popular FFmpeg project's libraries to decode audio formats that macOS' CoreAudio is not able to natively decode, eg - FLAC, Vorbis, True Audio, Monkey's Audio.
+Aural Player makes use of the popular **FFmpeg** project's libraries to decode audio formats that macOS' **CoreAudio** is not able to natively decode, eg - FLAC, Vorbis, True Audio, Monkey's Audio.
 
 Specifically, the following 4 libraries are used:
 
