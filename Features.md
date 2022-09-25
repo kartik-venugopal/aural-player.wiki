@@ -18,6 +18,8 @@
 | Format        | Support | File extensions | Container formats | Codec variants | Notes |
 |------------------|-------------------|------------------|-------------------|------------------|-------------------|
 | MP3           | native  | .mp3       | | | |
+| MP4           | native  | .mp4       | | | Audio only. Only native audio formats supported - eg. AAC, AC-3, MP3, ALAC |
+| M4V           | native  | .m4v       | | | Audio only |
 | AAC           | native  | .aac, .m4a, .m4b, .m4r       | M4A, CAF | | |
 | ALAC           | native  | .alac, .m4a, .m4b, .m4r       | M4A, CAF | | |
 | AIFF/AIFC           | native  | .aif, .aiff, .aifc       | CAF | | |
@@ -48,9 +50,7 @@ M4A, OGG, Matroska Audio (MKA), Apple Core Audio Format (CAF)
 
 #### NOTE (File extensions)
 
-Your audio files must have one of the following file extensions (case does not matter). Otherwise, they will be rejected by the app.
-
-aac, adts, aif, aiff, aifc, amr, caf, mp1, mp2, mp3, m4a, m4b, m4r, snd, au, sd2, wav, ac3, flac, ogg, oga, opus, wma, dsf, dsd, dff, mpc, ape, wv, mka, tta, tak, ra, rm
+Your audio files must have one of the file extensions in the table of audio formats above (case does not matter). Otherwise, they will be rejected by the app.
 
 ### Playlist files
 M3U / M3U8
