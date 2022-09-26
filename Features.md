@@ -76,7 +76,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
    * Save effects settings as presets ... per effects unit or all effects as a whole
    * Recording of clips in AAC/ALAC/AIFF formats - captures applied effects
 
-<sup>1</sup> <sub>The AU plug-in must be an effect / analysis unit that processes audio in real-time, and must provide a custom user interface. Generators (such as synthesizers and instruments) and mixers are not supported.</sub>
+<sup>1</sup> <sub>The AU plug-in must be an effect / analysis unit that processes audio in real-time. Generators (such as synthesizers and instruments) and mixers are not supported.</sub>
 
 ## Track information
 
