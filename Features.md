@@ -37,6 +37,10 @@
 | Real Audio     | ffmpeg  | .ra, .rm       | RM | RealAudio 1 (14.4)<br>RealAudio 2 (28.8)<br>RealAudio 4/5 (Sipro ACELP-NET)<br>RealAudio 6 (Cook / G2)<br>RealAudio 10 (RALF Lossless) | |
 | Windows Media Audio (WMA)     | ffmpeg  | .wma       | | WMA V1<br>WMA V2<br>WMA Lossless<br>WMA Pro<br>WMA Voice | |
 | Tom's lossless Audio Kompressor (TAK)     | ffmpeg  | .tak       | | | |
+| MOD    | ffmpeg (via libopenmpt)  | .mod       | | | |
+| Impulse Tracker (IT)     | ffmpeg (via libopenmpt)  | .it       | | | |
+| FastTracker 2 (XM)     | ffmpeg (via libopenmpt)  | .xm       | | | |
+| ScreamTracker 3 (S3M)     | ffmpeg (via libopenmpt)  | .s3m       | | | |
 
 #### Notes
 
