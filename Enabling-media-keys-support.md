@@ -6,7 +6,7 @@ You can control Aural Player's playback with the standard macOS media keys, allo
 
 **NOTE**
 * Media keys support is available from version 1.3.0 onwards.
-* You will have to repeat this simple process whenever you upgrade to a new version of the app, because the macOS Accessibility permissions are tied to a single instance of the app.
+* You may have to repeat this simple process whenever you upgrade to a new version of the app, unless you replace the older version with the newer version in the same file system location.
 
 ## Demo
 
