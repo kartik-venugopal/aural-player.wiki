@@ -86,6 +86,7 @@ NOTE - Only references to the local filesystem will be read. References to onlin
 
    * ID3, iTunes, Vorbis Comment, ApeV2, WMA, and other metadata (when available). Option to export textual metadata as HTML/JSON.
    * Cover art (when available). When the file does not contain cover art, the MusicBrainz online database will be queried for cover art (if artist and album/title metadata are available). Option to export cover art as JPEG/PNG.
+   * Last.fm scrobbling and "love/unlove". Caching and retrying of failed scrobble attempts (max 5 total attempts).
    * Lyrics (when available)
    * File system information and technical audio data
 
