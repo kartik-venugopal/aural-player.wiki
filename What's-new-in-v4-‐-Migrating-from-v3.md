@@ -16,12 +16,16 @@ The Library is where you will also view and manage your custom playlists (see "M
 
 Easily play tracks, groups, or folders from the Library with a single click or from convenient context menus.
 
-### Managed Playlists
+### Managed (Custom) Playlists
 
-A Managed Playlist is a sequence of tracks that can be easily created from any arbitrary selection of tracks from anywhere in the app - Play Queue, Library, Tune Browser (from folders or a selection of files), or even from Favorites, History, and Bookmarks. 
+A Managed or Custom Playlist is a sequence of tracks that you can easily create from any arbitrary selection of tracks from anywhere in the app - Play Queue, Library, Tune Browser (from folders or a selection of files), or even from Favorites, History, and Bookmarks. 
 
 You can conveniently create and manage as many playlists as you want, and play them with a single click from the Library, where they are displayed.
 
+As with the new Play Queue, tracks in Playlists are _not_ grouped. They are structured and displayed as a linear sequence.
+
 ### Theming - Fonts and Colors
+
+v4 has the same theming options as v3 did, but customization of the font/color schemes has been greatly simplified. Wherever it made sense, redundant settings have been consolidated, in places where settings can be more broadly applied (eg - sliders and other controls signifying activity now all reuse the same color setting). The color schemes in v3 had 37 settings, while there are now only 12 settings in v4.
 
 ### User settings and app state - will I lose some data ?
