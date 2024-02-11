@@ -9,8 +9,8 @@ Notes:
 ### 2 new app modes
 
 v4 brings 2 new app presentation modes, for even more ways to lay out and interact with the app:
-- Unified mode: A single resizable window that encapsulates all the core modules of the app. Think of how the native Music app window behaves.
-- Compact mode: A single compact fixed-size window that lets you do the essentials, with track cover art prominently displayed. Think of how the native Music app's "Miniplayer" looks and feels.
+- **Unified mode**: A single resizable window that encapsulates all the core modules of the app. Think of how the native Music app window behaves.
+- **Compact mode**: A single compact fixed-size window that lets you do the essentials, with track cover art prominently displayed. Think of how the native Music app's "Miniplayer" looks and feels.
 
 ### Library & Tune Browser
 
