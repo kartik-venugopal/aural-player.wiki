@@ -6,6 +6,12 @@ Notes:
 - Groupings of tracks can be found in the new v4 Library (see the next section for a detailed description).
 - v4 introduces _Managed Playlists_ (see section below for a detailed description).
 
+### 2 new app modes
+
+v4 brings 2 new app presentation modes, for even more ways to lay out and interact with the app:
+- Unified mode: A single resizable window that encapsulates all the core modules of the app. Think of how the native Music app window behaves.
+- Compact mode: A single compact fixed-size window that lets you do the essentials, with track cover art prominently displayed. Think of how the native Music app's "Miniplayer" looks and feels.
+
 ### Library & Tune Browser
 
 v4 introduces a new and full-fledged music library module that provides a nicely organized and searchable view of your entire music collection. Tracks are grouped by artist, album, genre, and decade **(NEW!)**, and your playlist files (eg. M3U) are also displayed as groups of tracks. Future app versions may allow custom groupings by a metadata field of your choice (eg. composer).
